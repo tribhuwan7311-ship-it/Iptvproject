@@ -1,0 +1,11 @@
+#EXTM3U
+#EXTINF:-1 group-title="Sports & Football",IPTV-Org Sports & Football Channels
+https://iptv-org.github.io/iptv/categories/sports.m3u
+#EXTINF:-1 group-title="French Language",IPTV-Org French Language Channels
+https://iptv-org.github.io/iptv/languages/fra.m3u
+#EXTINF:-1 group-title="France",IPTV-Org France Channels
+https://iptv-org.github.io/iptv/countries/fr.m3u
+#EXTINF:-1 group-title="Morocco",IPTV-Org Morocco Channels
+https://iptv-org.github.io/iptv/countries/ma.m3u
+#EXTINF:-1 group-title="Algeria",IPTV-Org Algeria Channels
+https://iptv-org.github.io/iptv/countries/dz.m3u
