@@ -1,0 +1,21 @@
+#EXTM3U
+
+#EXTINF:-1 group-title="Sports & Cricket",IPTV-Org Sports & Cricket Channels
+
+https://iptv-org.github.io/iptv/categories/sports.m3u
+
+#EXTINF:-1 group-title="India",IPTV-Org India Channels
+
+https://iptv-org.github.io/iptv/countries/in.m3u
+
+#EXTINF:-1 group-title="Hindi",IPTV-Org Hindi Channels
+
+https://iptv-org.github.io/iptv/languages/hin.m3u
+
+#EXTINF:-1 group-title="Nepali",IPTV-Org Nepal Channels
+
+https://iptv-org.github.io/iptv/countries/np.m3u
+
+#EXTINF:-1 group-title="Nepali Language",IPTV-Org Nepali Language Channels
+
+https://iptv-org.github.io/iptv/languages/nep.m3u
