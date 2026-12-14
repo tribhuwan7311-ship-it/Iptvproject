@@ -4,7 +4,7 @@ Expiry: none. These links do not expire.
 
 ## Short links — direct channels (use these in your player)
 
-### Cricket + India + Hindi + Nepali — 1,369 channels
+### Cricket + Hindi + Nepali — 861 channels
 https://raw.githubusercontent.com/tribhuwan7311-ship-it/Iptvproject/main/cricket.m3u
 
 ### English + French language — 3,375 channels
@@ -14,7 +14,7 @@ https://raw.githubusercontent.com/tribhuwan7311-ship-it/Iptvproject/main/en-fr.m
 https://raw.githubusercontent.com/tribhuwan7311-ship-it/Iptvproject/main/fr-ma-dz.m3u
 
 These short playlists contain the real channels directly, grouped by
-Sports, Hindi, India, Nepali, English, French, France, Morocco and Algeria.
+Sports, Hindi, Nepali, English, French, France, Morocco and Algeria.
 
 ## Original source-list links (links to other lists; many players won't expand these)
 
