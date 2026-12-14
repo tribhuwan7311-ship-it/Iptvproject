@@ -2,21 +2,26 @@
 
 Expiry: none. These links do not expire.
 
-## Short links (use these in your player)
+## Short links — direct channels (use these in your player)
 
-### Cricket + India + Hindi + Nepali
+### Cricket + India + Hindi + Nepali — 1,369 channels
 https://raw.githubusercontent.com/tribhuwan7311-ship-it/Iptvproject/main/cricket.m3u
 
-### English + French language
+### English + French language — 3,375 channels
 https://raw.githubusercontent.com/tribhuwan7311-ship-it/Iptvproject/main/en-fr.m3u
 
-### French — France, Morocco, Algeria
+### French — France, Morocco, Algeria — 1,020 channels
 https://raw.githubusercontent.com/tribhuwan7311-ship-it/Iptvproject/main/fr-ma-dz.m3u
 
-## Original long-name links (same playlists)
+These short playlists contain the real channels directly, grouped by
+Sports, Hindi, India, Nepali, English, French, France, Morocco and Algeria.
+
+## Original source-list links (links to other lists; many players won't expand these)
 
 - https://raw.githubusercontent.com/tribhuwan7311-ship-it/Iptvproject/main/cricket_india_hindi_and_nepali_iptv_playlist.m3u
 - https://raw.githubusercontent.com/tribhuwan7311-ship-it/Iptvproject/main/english_and_french_language_iptv_playlist.m3u
 - https://raw.githubusercontent.com/tribhuwan7311-ship-it/Iptvproject/main/french_france_morocco_and_algeria_iptv_playlist.m3u
 
 Add each link separately in your player as an M3U URL playlist.
+Free public streams may sometimes be slow or offline, and channels
+marked geo-blocked may not play from France.
