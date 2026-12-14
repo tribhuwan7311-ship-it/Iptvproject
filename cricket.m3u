@@ -1085,3 +1085,38 @@ https://streaming.tvnepal.com:19360/raynewsdaily/720p.m3u8
 https://streaming.tvnepal.com:19360/raynewsdaily/480p.m3u8
 #EXTINF:-1 tvg-id="TVTodayJanakpur.np@SD" tvg-logo="https://i.imgur.com/5fZF69m.png" group-title="Nepali",TV Today Janakpur
 https://tvtoday.rpmc.com.np/hls/bipashatech/1_2/index.m3u8
+
+
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212622
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[IN*] Willow Cricket (B)" tvg-logo="" group-title="INDIA",[IN*] Willow Cricket (B)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212621
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[IN*] Willow Cricket (A)" tvg-logo="" group-title="INDIA",[IN*] Willow Cricket (A)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212620
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[IN*] Ten Sports HD" tvg-logo="" group-title="INDIA",[IN*] Ten Sports HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212619
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[IN*] TEN CRICKET" tvg-logo="" group-title="INDIA",[IN*] TEN CRICKET
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212618
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[IN*] TEN 3" tvg-logo="" group-title="INDIA",[IN*] TEN 3
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212617
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[IN*] TEN 2" tvg-logo="" group-title="INDIA",[IN*] TEN 2
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212616
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[IN*] TEN 1" tvg-logo="" group-title="INDIA",[IN*] TEN 1
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212615
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[IN*] Starzplay Criclife 2" tvg-logo="" group-title="INDIA",[IN*] Starzplay Criclife 2
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212614
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[IN*] Starzplay Criclife 1" tvg-logo="" group-title="INDIA",[IN*] Starzplay Criclife 1
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212613
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[IN*] Star Sports 3" tvg-logo="" group-title="INDIA",[IN*] Star Sports 3
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212612
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[IN*] Star Sports 2" tvg-logo="" group-title="INDIA",[IN*] Star Sports 2
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212611
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[IN*] Star Sports 1" tvg-logo="" group-title="INDIA",[IN*] Star Sports 1
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212610
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[IN*] Sony Ten 3" tvg-logo="" group-title="INDIA",[IN*] Sony Ten 3
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212609
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[IN*] Sony Ten 2" tvg-logo="" group-title="INDIA",[IN*] Sony Ten 2
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212608
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[IN*] Sony Ten 1" tvg-logo="" group-title="INDIA",[IN*] Sony Ten 1
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212607
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[IN*] Sony Six" tvg-logo="" group-title="INDIA",[IN*] Sony Six
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212606
