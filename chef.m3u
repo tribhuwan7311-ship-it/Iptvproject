@@ -1993,3 +1993,111 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/vatican_media_europa/live.livx/
 
 #EXTINF:-1 tvg-id="ZitataTV.mq@SD" tvg-logo="https://i.imgur.com/KJmefse.png" group-title="French Language",Zitata TV
 https://live.zitata.tv/direct-hls/playlist.m3u8
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᴴᴰ CANAL + CAN (AF)" tvg-logo="https://www.canalplusgroup.com/_next/image?url=%2Fuploads%2Fcan_fond_blanc_bb4f5f3a21.png%3Fs%3D720x400%26f%3Dwebp&w=2560&q=75" group-title="CANAL+ AFRIQUE",ᴴᴰ CANAL + CAN (AF)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/122454
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: CANAL+ SPORT 1 HD" tvg-logo="https://s13.gifyu.com/images/SCBtl.png" group-title="CANAL+ AFRIQUE",C+AF: CANAL+ SPORT 1 HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/178156
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: CANAL+ SPORT 3 HD" tvg-logo="https://s13.gifyu.com/images/SCBtn.png" group-title="CANAL+ AFRIQUE",C+AF: CANAL+ SPORT 3 HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/178158
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: CANAL+ SPORT 4 HD" tvg-logo="https://s13.gifyu.com/images/SCBtI.png" group-title="CANAL+ AFRIQUE",C+AF: CANAL+ SPORT 4 HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/178159
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: CANAL+ SPORT 5 HD" tvg-logo="https://s13.gifyu.com/images/SCBtd.png" group-title="CANAL+ AFRIQUE",C+AF: CANAL+ SPORT 5 HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141425
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: CANAL+ PREMIERE CENTRE HD" tvg-logo="https://s13.gifyu.com/images/SCBoH.png" group-title="CANAL+ AFRIQUE",C+AF: CANAL+ PREMIERE CENTRE HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141416
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: CANAL+ PREMIERE OUEST HD" tvg-logo="https://s13.gifyu.com/images/SCBoK.png" group-title="CANAL+ AFRIQUE",C+AF: CANAL+ PREMIERE OUEST HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141415
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: CANAL+ ACTION CENTRE HD" tvg-logo="https://s13.gifyu.com/images/SCBoM.png" group-title="CANAL+ AFRIQUE",C+AF: CANAL+ ACTION CENTRE HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141424
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="(CSAT-AF)Canal + Family Ouest HD" tvg-logo="https://s13.gifyu.com/images/SCBop.png" group-title="CANAL+ AFRIQUE",(CSAT-AF)Canal + Family Ouest HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/91811
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: CANAL+ FAMILY OUEST HD" tvg-logo="https://s13.gifyu.com/images/SCBop.png" group-title="CANAL+ AFRIQUE",C+AF: CANAL+ FAMILY OUEST HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141423
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: CANAL+ ELLES CENTRE HD" tvg-logo="https://s13.gifyu.com/images/SCBoT.png" group-title="CANAL+ AFRIQUE",C+AF: CANAL+ ELLES CENTRE HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141419
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="(CSAT-AF)Canal + Elles Ouest HD" tvg-logo="https://s13.gifyu.com/images/SCBow.png" group-title="CANAL+ AFRIQUE",(CSAT-AF)Canal + Elles Ouest HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/91810
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: CANAL+ CINEMA CENTRE HD" tvg-logo="https://s13.gifyu.com/images/SCBoN.png" group-title="CANAL+ AFRIQUE",C+AF: CANAL+ CINEMA CENTRE HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141421
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="(CSAT-AF)Canal + Cinéma Ouest" tvg-logo="" group-title="CANAL+ AFRIQUE",(CSAT-AF)Canal + Cinéma Ouest
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/91805
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="(CSAT-AF)Canal + Cinéma Ouest HD" tvg-logo="https://s13.gifyu.com/images/SCB1A.png" group-title="CANAL+ AFRIQUE",(CSAT-AF)Canal + Cinéma Ouest HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/91809
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: CANAL+ POP CENTRE HD" tvg-logo="https://s13.gifyu.com/images/SCBoz.png" group-title="CANAL+ AFRIQUE",C+AF: CANAL+ POP CENTRE HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141418
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: CANAL+ POP OUEST HD" tvg-logo="https://s13.gifyu.com/images/SCBox.png" group-title="CANAL+ AFRIQUE",C+AF: CANAL+ POP OUEST HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141417
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="(CSAT-AF)Canal + Ouest HD" tvg-logo="https://s13.gifyu.com/images/SCBow.png" group-title="CANAL+ AFRIQUE",(CSAT-AF)Canal + Ouest HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/91807
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: CANAL+ MOTO GP" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-plus-moto-gp-fr.png" group-title="CANAL+ AFRIQUE",C+AF: CANAL+ MOTO GP
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141422
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="(CSAT-AF)Canal + Family Ouest" tvg-logo="https://s13.gifyu.com/images/SCBop.png" group-title="CANAL+ AFRIQUE",(CSAT-AF)Canal + Family Ouest
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/91804
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="AF: MABOKE" tvg-logo="https://i.imgur.com/SYNQh2y.png" group-title="AFRICA",AF: MABOKE
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/134634
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="FR: PULAAGU" tvg-logo="https://i.imgur.com/62xE5GD.png" group-title="FRANCE JEUNESSE",FR: PULAAGU
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/134636
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="AF: BOMOKO MEDIA" tvg-logo="" group-title="AFRICA",AF: BOMOKO MEDIA
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/162382
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: SUNNA TV SAVANA (Nigeria)" tvg-logo="" group-title="CANAL+ AFRIQUE",C+AF: SUNNA TV SAVANA (Nigeria)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141414
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: SINEMA ZETU (Tanzania)" tvg-logo="" group-title="CANAL+ AFRIQUE",C+AF: SINEMA ZETU (Tanzania)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141413
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: RTNK TV (Congo-Kinshasa)" tvg-logo="" group-title="CANAL+ AFRIQUE",C+AF: RTNK TV (Congo-Kinshasa)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141412
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: RTG 2 HD (Guinea)" tvg-logo="https://www.lyngsat.com/logo/tv/rr/rtg-2-gn.png" group-title="CANAL+ AFRIQUE",C+AF: RTG 2 HD (Guinea)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141411
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: RTCE MONDE" tvg-logo="" group-title="CANAL+ AFRIQUE",C+AF: RTCE MONDE
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141410
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: RTB Zénith (Burkina Faso)" tvg-logo="https://i.imgur.com/0nzGzwi.png" group-title="CANAL+ AFRIQUE",C+AF: RTB Zénith (Burkina Faso)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141409
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="ᶠʰᵈ PITCHOUN (FR)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/pitchoun-tv-fr.png" group-title="FRANCE JEUNESSE",ᶠʰᵈ PITCHOUN (FR)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141408
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: ONE TV" tvg-logo="" group-title="CANAL+ AFRIQUE",C+AF: ONE TV
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141407
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="AF: TRACE TOCA" tvg-logo="https://s13.gifyu.com/images/SCBow.png" group-title="CANAL+ AFRIQUE",AF: TRACE TOCA
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141406
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: MOURCHID TV (Senegal)" tvg-logo="" group-title="CANAL+ AFRIQUE",C+AF: MOURCHID TV (Senegal)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141404
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: MAYOTTE 1ERE HD" tvg-logo="" group-title="CANAL+ AFRIQUE",C+AF: MAYOTTE 1ERE HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141403
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: A+ BENIN HD" tvg-logo="https://i.imgur.com/VPTb9nC.png" group-title="CANAL+ AFRIQUE",C+AF: A+ BENIN HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141402
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: MALAIKA TV (Congo-Kinshasa)" tvg-logo="" group-title="CANAL+ AFRIQUE",C+AF: MALAIKA TV (Congo-Kinshasa)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141401
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: LERAL TV (Senegal)" tvg-logo="" group-title="CANAL+ AFRIQUE",C+AF: LERAL TV (Senegal)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141400
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: LABARI TV (Niger)" tvg-logo="" group-title="CANAL+ AFRIQUE",C+AF: LABARI TV (Niger)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141399
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: KTN News (Kenya)" tvg-logo="" group-title="CANAL+ AFRIQUE",C+AF: KTN News (Kenya)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141398
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: KTN Home (Kenya)" tvg-logo="" group-title="CANAL+ AFRIQUE",C+AF: KTN Home (Kenya)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141397
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: KABACK TV (Guinea)" tvg-logo="" group-title="CANAL+ AFRIQUE",C+AF: KABACK TV (Guinea)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141396
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: IMPACT TV (Burkina Faso)" tvg-logo="" group-title="CANAL+ AFRIQUE",C+AF: IMPACT TV (Burkina Faso)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141395
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: HOREB TV (Congo-Kinshasa)" tvg-logo="" group-title="CANAL+ AFRIQUE",C+AF: HOREB TV (Congo-Kinshasa)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141394
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: HK 6 Télé (Congo-Kinshasa)" tvg-logo="" group-title="CANAL+ AFRIQUE",C+AF: HK 6 Télé (Congo-Kinshasa)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141393
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: Heritage TV (Burundi)" tvg-logo="" group-title="CANAL+ AFRIQUE",C+AF: Heritage TV (Burundi)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141392
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="AF: EDAN" tvg-logo="" group-title="CANAL+ AFRIQUE",AF: EDAN
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141391
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: FULBE (Senegal)" tvg-logo="" group-title="CANAL+ AFRIQUE",C+AF: FULBE (Senegal)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141390
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: EVANGILE TV" tvg-logo="" group-title="CANAL+ AFRIQUE",C+AF: EVANGILE TV
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141389
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: EDEN TV (Benin)" tvg-logo="" group-title="CANAL+ AFRIQUE",C+AF: EDEN TV (Benin)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141388
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: EATV 5 (Tanzania)" tvg-logo="" group-title="CANAL+ AFRIQUE",C+AF: EATV 5 (Tanzania)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141387
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: DBS TV (Cameroon)" tvg-logo="" group-title="CANAL+ AFRIQUE",C+AF: DBS TV (Cameroon)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141386
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: CAPITAL SANTE TV (Cameroon)" tvg-logo="" group-title="CANAL+ AFRIQUE",C+AF: CAPITAL SANTE TV (Cameroon)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141385
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: CANAL EDUCATION (Senegal)" tvg-logo="" group-title="CANAL+ AFRIQUE",C+AF: CANAL EDUCATION (Senegal)
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141384
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="C+AF: CANAL+ CAN 2 HD" tvg-logo="" group-title="CANAL+ AFRIQUE",C+AF: CANAL+ CAN 2 HD
+http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/141383
