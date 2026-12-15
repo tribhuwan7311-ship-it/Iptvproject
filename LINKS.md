@@ -4,7 +4,7 @@ Expiry: none. These links do not expire.
 
 ## Short links — direct channels (use these in your player)
 
-### Hindi + Nepali + English Sports — 511 channels
+### Hindi + Nepali + English Sports — 508 channels
 https://raw.githubusercontent.com/tribhuwan7311-ship-it/Iptvproject/main/cricket.m3u
 
 Only Hindi, Nepali and English-language sports channels — no other
