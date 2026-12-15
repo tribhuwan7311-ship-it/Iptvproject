@@ -13,7 +13,7 @@ languages. Groups: English Sports 162, Hindi 334, Nepali 15.
 ### English + French language — 3,375 channels
 https://raw.githubusercontent.com/tribhuwan7311-ship-it/Iptvproject/main/en-fr.m3u
 
-### French — France, Morocco, Algeria — 519 working channels
+### French — France, Morocco, Algeria — 518 StreamVision-ready channels
 https://raw.githubusercontent.com/tribhuwan7311-ship-it/Iptvproject/main/fr-ma-dz.m3u
 
 ### 2nd code — French, France, Morocco, Algeria — 1,020 channels
