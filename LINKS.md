@@ -16,16 +16,16 @@ https://raw.githubusercontent.com/tribhuwan7311-ship-it/Iptvproject/main/en-fr.m
 ### French — France, Morocco, Algeria — 518 StreamVision-ready channels
 https://raw.githubusercontent.com/tribhuwan7311-ship-it/Iptvproject/main/fr-ma-dz.m3u
 
-### 2nd code — French, France, Morocco, Algeria — 1,020 channels
+### 2nd code — French, France, Morocco, Algeria — 518 StreamVision-ready channels
 https://raw.githubusercontent.com/tribhuwan7311-ship-it/Iptvproject/main/2ndcode.m3u
 
-Second short link for the French playlist above (same channels,
-direct version so players load the channels).
+Second short link for the French playlist above (same 518
+StreamVision-ready channels).
 
-### chef — French, France, Morocco, Algeria — 644 working channels
+### chef — French, France, Morocco, Algeria — 518 StreamVision-ready channels
 https://raw.githubusercontent.com/tribhuwan7311-ship-it/Iptvproject/main/chef.m3u
 
-Cleaned 15 Dec 2026: every channel was stream-tested and 376 non-working channels were removed (644 of 1,020 working). Lists: chef-working-list.txt and chef-removed-list.txt in this repo.
+Synced 15 Dec 2026 to the same 518 StreamVision-ready channels as fr-ma-dz.m3u (automatic quality, H.264 video). Earlier chef test lists: chef-working-list.txt and chef-removed-list.txt in this repo.
 
 These short playlists contain the real channels directly.
 
