@@ -1,0 +1,23 @@
+name: chef-test
+on:
+  push:
+    paths:
+      - ".github/workflows/chef-test.yml"
+      - "tools/test_chef.py"
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test chef channels
+        run: python3 tools/test_chef.py
+      - name: Commit results
+        run: |
+          git config user.name "chef-test-bot"
+          git config user.email "chef-test-bot@users.noreply.github.com"
+          git add chef-working.m3u chef-working-list.txt chef-removed-list.txt chef-test-results.json
+          git commit -m "Chef channel test results [skip ci]" || echo "nothing to commit"
+          git push
