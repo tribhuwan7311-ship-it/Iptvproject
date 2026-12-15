@@ -22,10 +22,10 @@ https://raw.githubusercontent.com/tribhuwan7311-ship-it/Iptvproject/main/2ndcode
 Second short link for the French playlist above (same channels,
 direct version so players load the channels).
 
-### chef — French, France, Morocco, Algeria — 1,020 channels
+### chef — French, France, Morocco, Algeria — 644 working channels
 https://raw.githubusercontent.com/tribhuwan7311-ship-it/Iptvproject/main/chef.m3u
 
-Copy of 2ndcode.m3u (same channels).
+Cleaned 15 Dec 2026: every channel was stream-tested and 376 non-working channels were removed (644 of 1,020 working). Lists: chef-working-list.txt and chef-removed-list.txt in this repo.
 
 These short playlists contain the real channels directly.
 
