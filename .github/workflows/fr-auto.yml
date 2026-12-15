@@ -1,0 +1,25 @@
+name: fr-auto
+on:
+  push:
+    paths:
+      - ".github/workflows/fr-auto.yml"
+      - "tools/restore_masters.py"
+permissions:
+  contents: write
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Switch channels to automatic quality
+        run: |
+          python3 tools/restore_masters.py fr-ma-dz.m3u | tee /tmp/summary.txt
+          cat /tmp/summary.txt >> "$GITHUB_STEP_SUMMARY"
+      - name: Commit playlist
+        run: |
+          git config user.name "playlist-test-bot"
+          git config user.email "playlist-test-bot@users.noreply.github.com"
+          git add fr-ma-dz.m3u
+          git commit -m "Switch fr-ma-dz channels to automatic quality [skip ci]" || echo "nothing to commit"
+          git push
