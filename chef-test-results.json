@@ -1,0 +1,6127 @@
+{
+ "total": 1020,
+ "working": 644,
+ "removed": 376,
+ "results": {
+  "21": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Arena Sport 1 Premium",
+   "group": "Sports & Football"
+  },
+  "23": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Arena Sport Premium M1",
+   "group": "Sports & Football"
+  },
+  "15": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Alfa Sport (1080p) [Not 24/7]",
+   "group": "Sports & Football"
+  },
+  "16": {
+   "ok": true,
+   "reason": "ok",
+   "name": "American Ninja Warrior (1080p)",
+   "group": "Sports & Football"
+  },
+  "12": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "ADO TV (720p)",
+   "group": "Sports & Football"
+  },
+  "11": {
+   "ok": true,
+   "reason": "ok",
+   "name": "ACL Cornhole TV (1080p)",
+   "group": "Sports & Football"
+  },
+  "9": {
+   "ok": true,
+   "reason": "ok",
+   "name": "ACC Digital Network (1080p)",
+   "group": "Sports & Football"
+  },
+  "19": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Arena4",
+   "group": "Sports & Football"
+  },
+  "24": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Arena Sport Premium M2",
+   "group": "Sports & Football"
+  },
+  "25": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Arena Sport Premium M3",
+   "group": "Sports & Football"
+  },
+  "30": {
+   "ok": false,
+   "reason": "HTTP 400",
+   "name": "Awapa Sports TV (1080p) [Not 24/7]",
+   "group": "Sports & Football"
+  },
+  "27": {
+   "ok": true,
+   "reason": "ok",
+   "name": "AS3 Sport TV (1080p)",
+   "group": "Sports & Football"
+  },
+  "31": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "AyM Sports (1080p)",
+   "group": "Sports & Football"
+  },
+  "26": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Arryadia (720p)",
+   "group": "Sports & Football"
+  },
+  "18": {
+   "ok": true,
+   "reason": "ok",
+   "name": "AntenaSport",
+   "group": "Sports & Football"
+  },
+  "17": {
+   "ok": true,
+   "reason": "ok",
+   "name": "AntenaPlay Events (576p) [Not 24/7]",
+   "group": "Sports & Football"
+  },
+  "35": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Band Sports (1080p)",
+   "group": "Sports & Football"
+  },
+  "29": {
+   "ok": true,
+   "reason": "ok",
+   "name": "ATG Live (720p)",
+   "group": "Sports & Football"
+  },
+  "36": {
+   "ok": true,
+   "reason": "ok",
+   "name": "beIN Sports 1 (720p)",
+   "group": "Sports & Football"
+  },
+  "10": {
+   "ok": true,
+   "reason": "ok",
+   "name": "ACI Sport TV SD (1080p)",
+   "group": "Sports & Football"
+  },
+  "37": {
+   "ok": true,
+   "reason": "ok",
+   "name": "beIN Sports 1 France (1080p)",
+   "group": "Sports & Football"
+  },
+  "7": {
+   "ok": true,
+   "reason": "ok",
+   "name": "30A Golf Kingdom (720p)",
+   "group": "Sports & Football"
+  },
+  "38": {
+   "ok": true,
+   "reason": "ok",
+   "name": "beIN Sports 2 (720p)",
+   "group": "Sports & Football"
+  },
+  "40": {
+   "ok": true,
+   "reason": "ok",
+   "name": "beIN Sports 4 (1080p)",
+   "group": "Sports & Football"
+  },
+  "39": {
+   "ok": true,
+   "reason": "ok",
+   "name": "beIN Sports 3 (720p)",
+   "group": "Sports & Football"
+  },
+  "41": {
+   "ok": true,
+   "reason": "ok",
+   "name": "beIN Sports 5 (1080p)",
+   "group": "Sports & Football"
+  },
+  "42": {
+   "ok": true,
+   "reason": "ok",
+   "name": "beIN Sports 6 (1080p)",
+   "group": "Sports & Football"
+  },
+  "43": {
+   "ok": true,
+   "reason": "ok",
+   "name": "beIN Sports 7 (1080p)",
+   "group": "Sports & Football"
+  },
+  "20": {
+   "ok": false,
+   "reason": "HTTP 503",
+   "name": "Arena Sport 1",
+   "group": "Sports & Football"
+  },
+  "22": {
+   "ok": false,
+   "reason": "HTTP 503",
+   "name": "Arena Sport 2",
+   "group": "Sports & Football"
+  },
+  "50": {
+   "ok": true,
+   "reason": "ok",
+   "name": "beIN SPORTS XTRA (1080p)",
+   "group": "Sports & Football"
+  },
+  "32": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Azteca Deportes Network (720p)",
+   "group": "Sports & Football"
+  },
+  "46": {
+   "ok": true,
+   "reason": "ok",
+   "name": "beIN Sports English 1 (1080p)",
+   "group": "Sports & Football"
+  },
+  "45": {
+   "ok": true,
+   "reason": "ok",
+   "name": "beIN Sports (720p)",
+   "group": "Sports & Football"
+  },
+  "44": {
+   "ok": true,
+   "reason": "ok",
+   "name": "beIN Sports 8 (1080p)",
+   "group": "Sports & Football"
+  },
+  "47": {
+   "ok": true,
+   "reason": "ok",
+   "name": "beIN Sports News (1080p)",
+   "group": "Sports & Football"
+  },
+  "1": {
+   "ok": true,
+   "reason": "ok",
+   "name": "5Live (1080p)",
+   "group": "Sports & Football"
+  },
+  "2": {
+   "ok": true,
+   "reason": "ok",
+   "name": "5Max (1080p)",
+   "group": "Sports & Football"
+  },
+  "51": {
+   "ok": true,
+   "reason": "ok",
+   "name": "beIN SPORTS XTRA en Espanol (1080p)",
+   "group": "Sports & Football"
+  },
+  "4": {
+   "ok": true,
+   "reason": "ok",
+   "name": "5Sport 4K (1080p)",
+   "group": "Sports & Football"
+  },
+  "48": {
+   "ok": true,
+   "reason": "ok",
+   "name": "beIN Sports Xtra 1 (1080p)",
+   "group": "Sports & Football"
+  },
+  "6": {
+   "ok": true,
+   "reason": "ok",
+   "name": "5Stars (1080p)",
+   "group": "Sports & Football"
+  },
+  "52": {
+   "ok": true,
+   "reason": "ok",
+   "name": "BEK Sports West (720p)",
+   "group": "Sports & Football"
+  },
+  "54": {
+   "ok": false,
+   "reason": "HTTP 400",
+   "name": "Belarus-5 HD (1080p)",
+   "group": "Sports & Football"
+  },
+  "3": {
+   "ok": true,
+   "reason": "ok",
+   "name": "5Plus (1080p)",
+   "group": "Sports & Football"
+  },
+  "0": {
+   "ok": true,
+   "reason": "ok",
+   "name": "5Gold (1080p)",
+   "group": "Sports & Football"
+  },
+  "28": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Astrahan.Ru Sport (720p)",
+   "group": "Sports & Football"
+  },
+  "5": {
+   "ok": true,
+   "reason": "ok",
+   "name": "5Sport",
+   "group": "Sports & Football"
+  },
+  "49": {
+   "ok": true,
+   "reason": "ok",
+   "name": "beIN Sports Xtra 2 (1080p)",
+   "group": "Sports & Football"
+  },
+  "33": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Bahrain Sports 1 (720p) [Not 24/7]",
+   "group": "Sports & Football"
+  },
+  "61": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Billiard TV (1080p) [Geo-blocked]",
+   "group": "Sports & Football"
+  },
+  "34": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Bahrain Sports 2 (720p) [Not 24/7]",
+   "group": "Sports & Football"
+  },
+  "75": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "CBC Sport [Geo-blocked]",
+   "group": "Sports & Football"
+  },
+  "56": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Bellator MMA",
+   "group": "Sports & Football"
+  },
+  "63": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Brondby TV",
+   "group": "Sports & Football"
+  },
+  "8": {
+   "ok": true,
+   "reason": "ok",
+   "name": "A Spor SD (1080p)",
+   "group": "Sports & Football"
+  },
+  "65": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Canal Showsport (720p)",
+   "group": "Sports & Football"
+  },
+  "13": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Africa 24 Sport (1080p)",
+   "group": "Sports & Football"
+  },
+  "79": {
+   "ok": false,
+   "reason": "invalid playlist",
+   "name": "CCTV-16 HD (1080p)",
+   "group": "Sports & Football"
+  },
+  "76": {
+   "ok": true,
+   "reason": "ok",
+   "name": "CBS Sports Golazo Network (720p)",
+   "group": "Sports & Football"
+  },
+  "77": {
+   "ok": true,
+   "reason": "ok",
+   "name": "CBS Sports HQ (720p)",
+   "group": "Sports & Football"
+  },
+  "83": {
+   "ok": false,
+   "reason": "HTTP 401",
+   "name": "CDN Deportes (720p) [Not 24/7]",
+   "group": "Sports & Football"
+  },
+  "80": {
+   "ok": true,
+   "reason": "ok",
+   "name": "CCTV-Billiards (1080p)",
+   "group": "Sports & Football"
+  },
+  "81": {
+   "ok": true,
+   "reason": "ok",
+   "name": "CCTV-Golf & Tennis (1080p)",
+   "group": "Sports & Football"
+  },
+  "70": {
+   "ok": false,
+   "reason": "HTTP 400",
+   "name": "Canal+ Sport 5 SK",
+   "group": "Sports & Football"
+  },
+  "68": {
+   "ok": false,
+   "reason": "HTTP 400",
+   "name": "Canal+ Sport 3 SK",
+   "group": "Sports & Football"
+  },
+  "71": {
+   "ok": false,
+   "reason": "HTTP 400",
+   "name": "Canal+ Sport 6 SK",
+   "group": "Sports & Football"
+  },
+  "73": {
+   "ok": false,
+   "reason": "HTTP 400",
+   "name": "Canal+ Sport 8 SK",
+   "group": "Sports & Football"
+  },
+  "69": {
+   "ok": false,
+   "reason": "HTTP 400",
+   "name": "Canal+ Sport 4 SK",
+   "group": "Sports & Football"
+  },
+  "67": {
+   "ok": false,
+   "reason": "HTTP 400",
+   "name": "Canal+ Sport 2 SK",
+   "group": "Sports & Football"
+  },
+  "72": {
+   "ok": false,
+   "reason": "HTTP 400",
+   "name": "Canal+ Sport 7 SK",
+   "group": "Sports & Football"
+  },
+  "74": {
+   "ok": false,
+   "reason": "HTTP 400",
+   "name": "Canal+ Sport SK",
+   "group": "Sports & Football"
+  },
+  "84": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Claro Sports (1080p)",
+   "group": "Sports & Football"
+  },
+  "92": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "DAZN 1 Portugal",
+   "group": "Sports & Football"
+  },
+  "94": {
+   "ok": true,
+   "reason": "ok",
+   "name": "DAZN Combat (684p)",
+   "group": "Sports & Football"
+  },
+  "87": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Cricket Gold (1080p)",
+   "group": "Sports & Football"
+  },
+  "88": {
+   "ok": true,
+   "reason": "ok",
+   "name": "CRTV (Chile) (720p)",
+   "group": "Sports & Football"
+  },
+  "85": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Colimdo TV (1080p)",
+   "group": "Sports & Football"
+  },
+  "96": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "DAZN F1 (1080p)",
+   "group": "Sports & Football"
+  },
+  "90": {
+   "ok": true,
+   "reason": "ok",
+   "name": "CT Sport (720p)",
+   "group": "Sports & Football"
+  },
+  "97": {
+   "ok": true,
+   "reason": "ok",
+   "name": "DAZN Heldinnen x Pluto TV",
+   "group": "Sports & Football"
+  },
+  "82": {
+   "ok": true,
+   "reason": "ok",
+   "name": "CCTV-Storm Football (1080p)",
+   "group": "Sports & Football"
+  },
+  "60": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Bicolor+ Premium [Geo-blocked]",
+   "group": "Sports & Football"
+  },
+  "98": {
+   "ok": true,
+   "reason": "ok",
+   "name": "DD Sports (1080p)",
+   "group": "Sports & Football"
+  },
+  "100": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "DeporTV (1080p)",
+   "group": "Sports & Football"
+  },
+  "58": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Bicolor+ Premium 2 (720p)",
+   "group": "Sports & Football"
+  },
+  "64": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Canal do Inter (720p) [Not 24/7]",
+   "group": "Sports & Football"
+  },
+  "66": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Canal+ Golf",
+   "group": "Sports & Football"
+  },
+  "53": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Belarus-5 (1080p) [Not 24/7]",
+   "group": "Sports & Football"
+  },
+  "108": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "DSports 2",
+   "group": "Sports & Football"
+  },
+  "14": {
+   "ok": false,
+   "reason": "segment HTTP 404",
+   "name": "Al Iraqia Sport (720p)",
+   "group": "Sports & Football"
+  },
+  "95": {
+   "ok": true,
+   "reason": "ok",
+   "name": "DAZN Darts x Pluto TV",
+   "group": "Sports & Football"
+  },
+  "107": {
+   "ok": true,
+   "reason": "ok",
+   "name": "DraftKings Network (1080p)",
+   "group": "Sports & Football"
+  },
+  "59": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Bicolor+ Premium 3 (720p)",
+   "group": "Sports & Football"
+  },
+  "57": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Bicolor+ (720p)",
+   "group": "Sports & Football"
+  },
+  "102": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Digi Sport 1 HD (1080p)",
+   "group": "Sports & Football"
+  },
+  "103": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Digi Sport 2 (1080i)",
+   "group": "Sports & Football"
+  },
+  "104": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Digi Sport 3 HD (1080i)",
+   "group": "Sports & Football"
+  },
+  "105": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Digi Sport 4 (1080i)",
+   "group": "Sports & Football"
+  },
+  "113": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "El-Heddaf TV (1080p)",
+   "group": "Sports & Football"
+  },
+  "110": {
+   "ok": true,
+   "reason": "ok",
+   "name": "DSports Uruguay Premium (1080p)",
+   "group": "Sports & Football"
+  },
+  "112": {
+   "ok": true,
+   "reason": "ok",
+   "name": "El Canal del Futbol (576p)",
+   "group": "Sports & Football"
+  },
+  "89": {
+   "ok": true,
+   "reason": "ok",
+   "name": "CRTV Sports and Entertainment SD (360p)",
+   "group": "Sports & Football"
+  },
+  "124": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "ESPN 3 Latin America (1080p)",
+   "group": "Sports & Football"
+  },
+  "120": {
+   "ok": true,
+   "reason": "ok",
+   "name": "ESPN 2 HD (720p)",
+   "group": "Sports & Football"
+  },
+  "122": {
+   "ok": true,
+   "reason": "ok",
+   "name": "ESPN 2 Latin America Colombia (1080p)",
+   "group": "Sports & Football"
+  },
+  "101": {
+   "ok": false,
+   "reason": "HTTP 429",
+   "name": "Diema Sport (1080p)",
+   "group": "Sports & Football"
+  },
+  "118": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Entel Gol+ (1080p)",
+   "group": "Sports & Football"
+  },
+  "127": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "ESPN 4 Latin America (1080p)",
+   "group": "Sports & Football"
+  },
+  "125": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "ESPN 3 Latin America Argentina",
+   "group": "Sports & Football"
+  },
+  "121": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "ESPN 2 Latin America Argentina",
+   "group": "Sports & Football"
+  },
+  "129": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "ESPN 6 Latin America (1080p)",
+   "group": "Sports & Football"
+  },
+  "78": {
+   "ok": false,
+   "reason": "variant HTTP 404",
+   "name": "CCTV-5+ (1080p)",
+   "group": "Sports & Football"
+  },
+  "126": {
+   "ok": true,
+   "reason": "ok",
+   "name": "ESPN 4 (1080p)",
+   "group": "Sports & Football"
+  },
+  "99": {
+   "ok": true,
+   "reason": "ok",
+   "name": "DD Sports HD (1080p)",
+   "group": "Sports & Football"
+  },
+  "130": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "ESPN 7 Latin America (1080p)",
+   "group": "Sports & Football"
+  },
+  "136": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "ESPN Latin America (1080p)",
+   "group": "Sports & Football"
+  },
+  "111": {
+   "ok": true,
+   "reason": "ok",
+   "name": "DT Play (720p)",
+   "group": "Sports & Football"
+  },
+  "109": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "DSports (1080p)",
+   "group": "Sports & Football"
+  },
+  "131": {
+   "ok": true,
+   "reason": "ok",
+   "name": "ESPN8: The Ocho (1080p)",
+   "group": "Sports & Football"
+  },
+  "119": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Equidia (1080p)",
+   "group": "Sports & Football"
+  },
+  "86": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Combate (720p)",
+   "group": "Sports & Football"
+  },
+  "134": {
+   "ok": true,
+   "reason": "ok",
+   "name": "ESPN (United States) HD (720p)",
+   "group": "Sports & Football"
+  },
+  "132": {
+   "ok": true,
+   "reason": "ok",
+   "name": "ESPN (Brazil) (1080p)",
+   "group": "Sports & Football"
+  },
+  "140": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "ESPN Premium",
+   "group": "Sports & Football"
+  },
+  "143": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Esport3 (1080p) [Geo-blocked]",
+   "group": "Sports & Football"
+  },
+  "139": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "ESPN Latin America Mexico",
+   "group": "Sports & Football"
+  },
+  "128": {
+   "ok": true,
+   "reason": "ok",
+   "name": "ESPN 5 Latin America (1080p)",
+   "group": "Sports & Football"
+  },
+  "141": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "ESPN Premium HD (1080p)",
+   "group": "Sports & Football"
+  },
+  "142": {
+   "ok": true,
+   "reason": "ok",
+   "name": "ESPNU HD (720p)",
+   "group": "Sports & Football"
+  },
+  "148": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Eurosport 1 Czechia",
+   "group": "Sports & Football"
+  },
+  "138": {
+   "ok": true,
+   "reason": "ok",
+   "name": "ESPN Latin America Colombia (1080p)",
+   "group": "Sports & Football"
+  },
+  "137": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "ESPN Latin America Argentina",
+   "group": "Sports & Football"
+  },
+  "150": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Eurosport 1 Hungary",
+   "group": "Sports & Football"
+  },
+  "156": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Eurosport 1 Spain (576p)",
+   "group": "Sports & Football"
+  },
+  "149": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Eurosport 1 Germany",
+   "group": "Sports & Football"
+  },
+  "146": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Eurosport 1 (1080p)",
+   "group": "Sports & Football"
+  },
+  "151": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Eurosport 1 Italy (720p)",
+   "group": "Sports & Football"
+  },
+  "147": {
+   "ok": true,
+   "reason": "ok (direct stream)",
+   "name": "Eurosport 1 Bulgaria",
+   "group": "Sports & Football"
+  },
+  "157": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Eurosport 1 Turkiye (1080p)",
+   "group": "Sports & Football"
+  },
+  "163": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "Eurosport 2 Germany",
+   "group": "Sports & Football"
+  },
+  "158": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Eurosport 1 UK (720p)",
+   "group": "Sports & Football"
+  },
+  "162": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Eurosport 2 Czechia",
+   "group": "Sports & Football"
+  },
+  "144": {
+   "ok": false,
+   "reason": "segment HTTP 403",
+   "name": "Esport3 Originals (1080p) [Not 24/7]",
+   "group": "Sports & Football"
+  },
+  "164": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Eurosport 2 Hungary",
+   "group": "Sports & Football"
+  },
+  "160": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Eurosport 2 (1080p)",
+   "group": "Sports & Football"
+  },
+  "154": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Eurosport 1 Russia (1080p)",
+   "group": "Sports & Football"
+  },
+  "161": {
+   "ok": true,
+   "reason": "ok (direct stream)",
+   "name": "Eurosport 2 Bulgaria",
+   "group": "Sports & Football"
+  },
+  "169": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Eurosport 2 Spain (1080p)",
+   "group": "Sports & Football"
+  },
+  "106": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Dong Nai TV 2 (1080p)",
+   "group": "Sports & Football"
+  },
+  "165": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Eurosport 2 Italy (540p)",
+   "group": "Sports & Football"
+  },
+  "174": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Eurosport 4K Czechia",
+   "group": "Sports & Football"
+  },
+  "171": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Eurosport 2 UK (540p)",
+   "group": "Sports & Football"
+  },
+  "170": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Eurosport 2 Turkiye",
+   "group": "Sports & Football"
+  },
+  "168": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Eurosport 2 Russia (1080p)",
+   "group": "Sports & Football"
+  },
+  "176": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Eurosport (France)",
+   "group": "Sports & Football"
+  },
+  "173": {
+   "ok": false,
+   "reason": "HTTP 429",
+   "name": "Eurosport 3 Polska (1080p)",
+   "group": "Sports & Football"
+  },
+  "180": {
+   "ok": false,
+   "reason": "RemoteDisconnected",
+   "name": "F1 Channel",
+   "group": "Sports & Football"
+  },
+  "178": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Eurovision Sport (1080p)",
+   "group": "Sports & Football"
+  },
+  "175": {
+   "ok": false,
+   "reason": "HTTP 429",
+   "name": "Eurosport 4 Polska (1080p)",
+   "group": "Sports & Football"
+  },
+  "182": {
+   "ok": false,
+   "reason": "invalid playlist",
+   "name": "FB TV (720p)",
+   "group": "Sports & Football"
+  },
+  "181": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Fast&FunBox",
+   "group": "Sports & Football"
+  },
+  "184": {
+   "ok": true,
+   "reason": "ok",
+   "name": "FIFA+ (1080p)",
+   "group": "Sports & Football"
+  },
+  "185": {
+   "ok": true,
+   "reason": "ok",
+   "name": "FIFA+ French (720p)",
+   "group": "Sports & Football"
+  },
+  "183": {
+   "ok": true,
+   "reason": "ok",
+   "name": "FCK Lovinderne",
+   "group": "Sports & Football"
+  },
+  "186": {
+   "ok": true,
+   "reason": "ok",
+   "name": "FIFA+ German (720p)",
+   "group": "Sports & Football"
+  },
+  "177": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Eurosport (Norway)",
+   "group": "Sports & Football"
+  },
+  "188": {
+   "ok": true,
+   "reason": "ok",
+   "name": "FIFA+ Italy (720p)",
+   "group": "Sports & Football"
+  },
+  "187": {
+   "ok": true,
+   "reason": "ok",
+   "name": "FIFA+ Hispanic America (720p)",
+   "group": "Sports & Football"
+  },
+  "190": {
+   "ok": true,
+   "reason": "ok",
+   "name": "FIFA+ Spain (720p)",
+   "group": "Sports & Football"
+  },
+  "189": {
+   "ok": true,
+   "reason": "ok",
+   "name": "FIFA+ Portuguese (720p)",
+   "group": "Sports & Football"
+  },
+  "193": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Fight Network (1080p)",
+   "group": "Sports & Football"
+  },
+  "192": {
+   "ok": true,
+   "reason": "ok",
+   "name": "FIFA+ Women (720p)",
+   "group": "Sports & Football"
+  },
+  "191": {
+   "ok": true,
+   "reason": "ok",
+   "name": "FIFA+ United States (720p)",
+   "group": "Sports & Football"
+  },
+  "195": {
+   "ok": true,
+   "reason": "ok",
+   "name": "FightBox HD",
+   "group": "Sports & Football"
+  },
+  "197": {
+   "ok": true,
+   "reason": "ok (direct stream)",
+   "name": "FightBox Rossiya",
+   "group": "Sports & Football"
+  },
+  "198": {
+   "ok": true,
+   "reason": "ok",
+   "name": "FITE 24/7 (1080p)",
+   "group": "Sports & Football"
+  },
+  "199": {
+   "ok": true,
+   "reason": "ok",
+   "name": "FloHockey (1080p)",
+   "group": "Sports & Football"
+  },
+  "200": {
+   "ok": true,
+   "reason": "ok",
+   "name": "FloRacing (1080p)",
+   "group": "Sports & Football"
+  },
+  "202": {
+   "ok": true,
+   "reason": "ok",
+   "name": "FOX (1080p)",
+   "group": "Sports & Football"
+  },
+  "203": {
+   "ok": true,
+   "reason": "ok",
+   "name": "FOX Central (1080p)",
+   "group": "Sports & Football"
+  },
+  "194": {
+   "ok": true,
+   "reason": "ok",
+   "name": "FightBox (720p)",
+   "group": "Sports & Football"
+  },
+  "201": {
+   "ok": false,
+   "reason": "invalid playlist",
+   "name": "FON TV (1080p)",
+   "group": "Sports & Football"
+  },
+  "205": {
+   "ok": true,
+   "reason": "ok",
+   "name": "FOX Central Guatemala (1080p)",
+   "group": "Sports & Football"
+  },
+  "204": {
+   "ok": true,
+   "reason": "ok",
+   "name": "FOX Central ElSalvador (1080p)",
+   "group": "Sports & Football"
+  },
+  "206": {
+   "ok": true,
+   "reason": "ok",
+   "name": "FOX Central Nicaragua (1080p)",
+   "group": "Sports & Football"
+  },
+  "207": {
+   "ok": true,
+   "reason": "ok",
+   "name": "FOX Central Pamana (1080p)",
+   "group": "Sports & Football"
+  },
+  "209": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Fox Sports 1 (720p)",
+   "group": "Sports & Football"
+  },
+  "208": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Fox Deportes (720p)",
+   "group": "Sports & Football"
+  },
+  "55": {
+   "ok": false,
+   "reason": "variant HTTP 504",
+   "name": "Belarus-5 Internet (1080p) [Not 24/7]",
+   "group": "Sports & Football"
+  },
+  "212": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "Fox Sports HD",
+   "group": "Sports & Football"
+  },
+  "214": {
+   "ok": true,
+   "reason": "ok",
+   "name": "FTF Sports (720p)",
+   "group": "Sports & Football"
+  },
+  "215": {
+   "ok": true,
+   "reason": "ok",
+   "name": "FTV (Bolivia) (720p)",
+   "group": "Sports & Football"
+  },
+  "216": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Fubo Sports Network (1080p)",
+   "group": "Sports & Football"
+  },
+  "213": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Fox Sports News (1080p)",
+   "group": "Sports & Football"
+  },
+  "218": {
+   "ok": true,
+   "reason": "ok",
+   "name": "FUEL TV (1080p)",
+   "group": "Sports & Football"
+  },
+  "217": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Fubo Sports Network HD (1080p)",
+   "group": "Sports & Football"
+  },
+  "220": {
+   "ok": true,
+   "reason": "ok",
+   "name": "FUEL TV US (1080p) [Geo-blocked]",
+   "group": "Sports & Football"
+  },
+  "219": {
+   "ok": true,
+   "reason": "ok",
+   "name": "FUEL TV AU (1080p)",
+   "group": "Sports & Football"
+  },
+  "222": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "FUTV (1080p)",
+   "group": "Sports & Football"
+  },
+  "223": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Game+ (720p)",
+   "group": "Sports & Football"
+  },
+  "224": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "GEM Fit",
+   "group": "Sports & Football"
+  },
+  "225": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Glory Kickboxing Poland (720p)",
+   "group": "Sports & Football"
+  },
+  "226": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Golazo Network (720p)",
+   "group": "Sports & Football"
+  },
+  "221": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Futbol (1080p)",
+   "group": "Sports & Football"
+  },
+  "227": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Golf + (1080p) [Geo-blocked]",
+   "group": "Sports & Football"
+  },
+  "228": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Golf Channel (Czech Republic)",
+   "group": "Sports & Football"
+  },
+  "230": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Golf Channel Latin America (1080p)",
+   "group": "Sports & Football"
+  },
+  "229": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "Golf Channel (United States) (576p)",
+   "group": "Sports & Football"
+  },
+  "231": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Hard Knocks (1080p) [Not 24/7]",
+   "group": "Sports & Football"
+  },
+  "232": {
+   "ok": true,
+   "reason": "ok",
+   "name": "HBCU-GO Sports (720p)",
+   "group": "Sports & Football"
+  },
+  "233": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Horse TV (720p)",
+   "group": "Sports & Football"
+  },
+  "62": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Boks TV (720p)",
+   "group": "Sports & Football"
+  },
+  "234": {
+   "ok": true,
+   "reason": "ok",
+   "name": "HTSpor TV (1080p)",
+   "group": "Sports & Football"
+  },
+  "236": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Inter TV (Italy) (1080p)",
+   "group": "Sports & Football"
+  },
+  "237": {
+   "ok": true,
+   "reason": "ok",
+   "name": "InTrouble (1080p)",
+   "group": "Sports & Football"
+  },
+  "91": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "DAZN 1 Germany",
+   "group": "Sports & Football"
+  },
+  "93": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "DAZN 2 Germany",
+   "group": "Sports & Football"
+  },
+  "239": {
+   "ok": true,
+   "reason": "ok",
+   "name": "ITV Deportes (720p)",
+   "group": "Sports & Football"
+  },
+  "242": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "K19",
+   "group": "Sports & Football"
+  },
+  "238": {
+   "ok": false,
+   "reason": "variant URLError",
+   "name": "IRIB 3 (1082p)",
+   "group": "Sports & Football"
+  },
+  "114": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Eleven Sports 1",
+   "group": "Sports & Football"
+  },
+  "115": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Eleven Sports 2 (1080p)",
+   "group": "Sports & Football"
+  },
+  "116": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Eleven Sports 3 (1080p)",
+   "group": "Sports & Football"
+  },
+  "117": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Eleven Sports 4 (1080p)",
+   "group": "Sports & Football"
+  },
+  "245": {
+   "ok": false,
+   "reason": "variant HTTP 404",
+   "name": "Kozoom TV (1080p)",
+   "group": "Sports & Football"
+  },
+  "123": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "ESPN 3 (1080p)",
+   "group": "Sports & Football"
+  },
+  "235": {
+   "ok": true,
+   "reason": "ok",
+   "name": "HTV Sports (1080p)",
+   "group": "Sports & Football"
+  },
+  "241": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Jordan Sport (1080p) [Geo-blocked]",
+   "group": "Sports & Football"
+  },
+  "246": {
+   "ok": true,
+   "reason": "ok",
+   "name": "KTV Sport (1080p)",
+   "group": "Sports & Football"
+  },
+  "249": {
+   "ok": true,
+   "reason": "ok",
+   "name": "L1 Max (1080p)",
+   "group": "Sports & Football"
+  },
+  "251": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Lacrosse TV (720p)",
+   "group": "Sports & Football"
+  },
+  "247": {
+   "ok": true,
+   "reason": "ok",
+   "name": "KTV Sport Plus (1080p)",
+   "group": "Sports & Football"
+  },
+  "135": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "ESPN Deportes HD (720p)",
+   "group": "Sports & Football"
+  },
+  "254": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "LRT Plius (1080p) [Geo-blocked]",
+   "group": "Sports & Football"
+  },
+  "133": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "ESPN (United States) (432p)",
+   "group": "Sports & Football"
+  },
+  "255": {
+   "ok": true,
+   "reason": "ok",
+   "name": "M4 Sport (1080p)",
+   "group": "Sports & Football"
+  },
+  "252": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Lazio Style Channel HD (720p)",
+   "group": "Sports & Football"
+  },
+  "250": {
+   "ok": true,
+   "reason": "ok",
+   "name": "L'Equipe (1080p)",
+   "group": "Sports & Football"
+  },
+  "257": {
+   "ok": false,
+   "reason": "invalid playlist",
+   "name": "M-Net Sport (720p)",
+   "group": "Sports & Football"
+  },
+  "145": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "European Racing Channel",
+   "group": "Sports & Football"
+  },
+  "152": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Eurosport 1 Portugal",
+   "group": "Sports & Football"
+  },
+  "243": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Kabaddi 24x7 (720p)",
+   "group": "Sports & Football"
+  },
+  "153": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Eurosport 1 Romania",
+   "group": "Sports & Football"
+  },
+  "155": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Eurosport 1 Serbia",
+   "group": "Sports & Football"
+  },
+  "260": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "Marquee Sports Network (576p)",
+   "group": "Sports & Football"
+  },
+  "258": {
+   "ok": true,
+   "reason": "ok",
+   "name": "MadeinBO TV (1080p)",
+   "group": "Sports & Football"
+  },
+  "159": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Eurosport 1 Polska (1080p)",
+   "group": "Sports & Football"
+  },
+  "266": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Match! Premier (576p)",
+   "group": "Sports & Football"
+  },
+  "259": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Maincast Sport",
+   "group": "Sports & Football"
+  },
+  "265": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Match! Planeta (576p)",
+   "group": "Sports & Football"
+  },
+  "274": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "Meridiano TV (576p)",
+   "group": "Sports & Football"
+  },
+  "269": {
+   "ok": true,
+   "reason": "ok (direct stream)",
+   "name": "Max Sport 1 (720p)",
+   "group": "Sports & Football"
+  },
+  "270": {
+   "ok": true,
+   "reason": "ok (direct stream)",
+   "name": "Max Sport 2 (720p)",
+   "group": "Sports & Football"
+  },
+  "273": {
+   "ok": true,
+   "reason": "ok (direct stream)",
+   "name": "MEGOGO Sport",
+   "group": "Sports & Football"
+  },
+  "271": {
+   "ok": true,
+   "reason": "ok (direct stream)",
+   "name": "Max Sport 3 (720p)",
+   "group": "Sports & Football"
+  },
+  "166": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Eurosport 2 Portugal",
+   "group": "Sports & Football"
+  },
+  "272": {
+   "ok": true,
+   "reason": "ok (direct stream)",
+   "name": "Max Sport 4",
+   "group": "Sports & Football"
+  },
+  "279": {
+   "ok": true,
+   "reason": "ok",
+   "name": "MMA-TV.com (1080p)",
+   "group": "Sports & Football"
+  },
+  "167": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Eurosport 2 Romania",
+   "group": "Sports & Football"
+  },
+  "256": {
+   "ok": true,
+   "reason": "ok",
+   "name": "M Sports (1080p)",
+   "group": "Sports & Football"
+  },
+  "282": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Monterrico TV",
+   "group": "Sports & Football"
+  },
+  "276": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Milan TV (720p)",
+   "group": "Sports & Football"
+  },
+  "284": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Movistar Deportes (1080p)",
+   "group": "Sports & Football"
+  },
+  "277": {
+   "ok": true,
+   "reason": "ok",
+   "name": "MLB (720p)",
+   "group": "Sports & Football"
+  },
+  "281": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Monster Jam (1080p)",
+   "group": "Sports & Football"
+  },
+  "275": {
+   "ok": true,
+   "reason": "ok",
+   "name": "MGG TV",
+   "group": "Sports & Football"
+  },
+  "172": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Eurosport 2 Polska (1080p)",
+   "group": "Sports & Football"
+  },
+  "285": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Mpira TV (1080p)",
+   "group": "Sports & Football"
+  },
+  "288": {
+   "ok": true,
+   "reason": "ok",
+   "name": "MUTV (720p)",
+   "group": "Sports & Football"
+  },
+  "293": {
+   "ok": true,
+   "reason": "ok",
+   "name": "NBC Sports NOW (1080p)",
+   "group": "Sports & Football"
+  },
+  "290": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Nautical Channel (720p)",
+   "group": "Sports & Football"
+  },
+  "292": {
+   "ok": true,
+   "reason": "ok",
+   "name": "NBA TV (720p)",
+   "group": "Sports & Football"
+  },
+  "294": {
+   "ok": true,
+   "reason": "ok",
+   "name": "NFL Channel (720p)",
+   "group": "Sports & Football"
+  },
+  "296": {
+   "ok": true,
+   "reason": "ok",
+   "name": "NHL Network (1080p)",
+   "group": "Sports & Football"
+  },
+  "295": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "NHL AntenaPlay (576i) [Not 24/7]",
+   "group": "Sports & Football"
+  },
+  "299": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Olympic Channel (1080p) [Geo-blocked]",
+   "group": "Sports & Football"
+  },
+  "298": {
+   "ok": false,
+   "reason": "HTTP 400",
+   "name": "Okko Futbol (576p)",
+   "group": "Sports & Football"
+  },
+  "297": {
+   "ok": true,
+   "reason": "ok",
+   "name": "NHRA TV (1080p)",
+   "group": "Sports & Football"
+  },
+  "300": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Oman Sports TV (1080p) [Not 24/7]",
+   "group": "Sports & Football"
+  },
+  "287": {
+   "ok": false,
+   "reason": "HTTP 500",
+   "name": "Multivision Sports (720p) [Not 24/7]",
+   "group": "Sports & Football"
+  },
+  "291": {
+   "ok": true,
+   "reason": "ok",
+   "name": "NBA AntenaPlay (576p)",
+   "group": "Sports & Football"
+  },
+  "289": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "N Sports (1080p)",
+   "group": "Sports & Football"
+  },
+  "179": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Extreme Sports Channel (576p)",
+   "group": "Sports & Football"
+  },
+  "283": {
+   "ok": true,
+   "reason": "ok",
+   "name": "More Than Sports TV (1080p)",
+   "group": "Sports & Football"
+  },
+  "301": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "ON Golf (1080p)",
+   "group": "Sports & Football"
+  },
+  "309": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Pac-12 Insider (1080p)",
+   "group": "Sports & Football"
+  },
+  "302": {
+   "ok": true,
+   "reason": "ok (direct stream)",
+   "name": "ON Sports HD (720p)",
+   "group": "Sports & Football"
+  },
+  "303": {
+   "ok": true,
+   "reason": "ok (direct stream)",
+   "name": "ON Sports+ (720p)",
+   "group": "Sports & Football"
+  },
+  "310": {
+   "ok": true,
+   "reason": "ok",
+   "name": "PBR RidePass (720p)",
+   "group": "Sports & Football"
+  },
+  "312": {
+   "ok": true,
+   "reason": "ok",
+   "name": "PFL MMA (720p)",
+   "group": "Sports & Football"
+  },
+  "313": {
+   "ok": true,
+   "reason": "ok",
+   "name": "PGA Tour (1080p)",
+   "group": "Sports & Football"
+  },
+  "304": {
+   "ok": true,
+   "reason": "ok",
+   "name": "One 2 (1080p)",
+   "group": "Sports & Football"
+  },
+  "311": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Persiana Fight",
+   "group": "Sports & Football"
+  },
+  "196": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "FightBox Poland (576i)",
+   "group": "Sports & Football"
+  },
+  "307": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Ovacion TV (720p) [Not 24/7]",
+   "group": "Sports & Football"
+  },
+  "315": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Pickleball TV (1080p) [Geo-blocked]",
+   "group": "Sports & Football"
+  },
+  "317": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Pluto TV Competition",
+   "group": "Sports & Football"
+  },
+  "318": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Pluto TV Deportes",
+   "group": "Sports & Football"
+  },
+  "280": {
+   "ok": true,
+   "reason": "ok",
+   "name": "MNB Sport (1080p)",
+   "group": "Sports & Football"
+  },
+  "319": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Pluto TV E-Sports",
+   "group": "Sports & Football"
+  },
+  "314": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Pickleball Now (720p) [Geo-blocked]",
+   "group": "Sports & Football"
+  },
+  "308": {
+   "ok": false,
+   "reason": "HTTP 502",
+   "name": "Overtime (1080p)",
+   "group": "Sports & Football"
+  },
+  "321": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Pluto TV Fishing",
+   "group": "Sports & Football"
+  },
+  "320": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Pluto TV Esportes",
+   "group": "Sports & Football"
+  },
+  "323": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Pluto TV Handbold Live",
+   "group": "Sports & Football"
+  },
+  "328": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Pluto TV Snooker 900 (Sweden) NO (720p)",
+   "group": "Sports & Football"
+  },
+  "327": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Pluto TV Snooker 900 (Sweden) DK (720p)",
+   "group": "Sports & Football"
+  },
+  "325": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Pluto TV Handboll Live",
+   "group": "Sports & Football"
+  },
+  "329": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Pluto TV Snooker 900 (United States)",
+   "group": "Sports & Football"
+  },
+  "330": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Pluto TV Sport (Germany)",
+   "group": "Sports & Football"
+  },
+  "322": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Pluto TV Handbold Highlights",
+   "group": "Sports & Football"
+  },
+  "331": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Pluto TV Sport (Sweden)",
+   "group": "Sports & Football"
+  },
+  "316": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "PK Sports (720p)",
+   "group": "Sports & Football"
+  },
+  "306": {
+   "ok": true,
+   "reason": "ok",
+   "name": "ORF Sport+",
+   "group": "Sports & Football"
+  },
+  "334": {
+   "ok": true,
+   "reason": "ok",
+   "name": "PokerGo",
+   "group": "Sports & Football"
+  },
+  "324": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Pluto TV Handboll Highlights",
+   "group": "Sports & Football"
+  },
+  "326": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Pluto TV Snooker 900 (Sweden) (720p)",
+   "group": "Sports & Football"
+  },
+  "338": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Premier Sports 2 (1080p)",
+   "group": "Sports & Football"
+  },
+  "339": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Premier Sports (1080p)",
+   "group": "Sports & Football"
+  },
+  "332": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Pluto TV Sport (Sweden) DK",
+   "group": "Sports & Football"
+  },
+  "333": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Pluto TV Sport (Sweden) NO",
+   "group": "Sports & Football"
+  },
+  "340": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Prima PPV 3 (576p)",
+   "group": "Sports & Football"
+  },
+  "341": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Prima Sport 1 (576p)",
+   "group": "Sports & Football"
+  },
+  "345": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Prima Sport 4 HD",
+   "group": "Sports & Football"
+  },
+  "342": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Prima Sport 2 (576p)",
+   "group": "Sports & Football"
+  },
+  "343": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Prima Sport 3 (576p)",
+   "group": "Sports & Football"
+  },
+  "336": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Polsat Sport Premium 1",
+   "group": "Sports & Football"
+  },
+  "350": {
+   "ok": true,
+   "reason": "ok",
+   "name": "RACER International (1080p)",
+   "group": "Sports & Football"
+  },
+  "337": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Polsat Sport Premium 2",
+   "group": "Sports & Football"
+  },
+  "347": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Prime (Syria) (1080p)",
+   "group": "Sports & Football"
+  },
+  "351": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Racer Network (1080p)",
+   "group": "Sports & Football"
+  },
+  "346": {
+   "ok": true,
+   "reason": "ok (direct stream)",
+   "name": "Prima Sport Czechia",
+   "group": "Sports & Football"
+  },
+  "352": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Racer Select (1080p)",
+   "group": "Sports & Football"
+  },
+  "355": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Rally TV (1080p)",
+   "group": "Sports & Football"
+  },
+  "356": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Real Madrid TV (1080p)",
+   "group": "Sports & Football"
+  },
+  "357": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Real Madrid TV English",
+   "group": "Sports & Football"
+  },
+  "210": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Fox Sports 2 (720p)",
+   "group": "Sports & Football"
+  },
+  "211": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Fox Sports (1080p)",
+   "group": "Sports & Football"
+  },
+  "344": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Prima Sport 4 (576p)",
+   "group": "Sports & Football"
+  },
+  "359": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Red Bull TV (1080p)",
+   "group": "Sports & Football"
+  },
+  "364": {
+   "ok": false,
+   "reason": "variant HTTP 404",
+   "name": "Red Bull TV SD (1080p)",
+   "group": "Sports & Football"
+  },
+  "360": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Red Bull TV AU (1080p)",
+   "group": "Sports & Football"
+  },
+  "361": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Red Bull TV BR (1080p)",
+   "group": "Sports & Football"
+  },
+  "362": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Red Bull TV DE (1080p)",
+   "group": "Sports & Football"
+  },
+  "363": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Red Bull TV ES (1080p)",
+   "group": "Sports & Football"
+  },
+  "353": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Radio Turrialba TV Sports (720p) [Not 24/7]",
+   "group": "Sports & Football"
+  },
+  "349": {
+   "ok": true,
+   "reason": "ok",
+   "name": "QazSport (480p) [Geo-blocked]",
+   "group": "Sports & Football"
+  },
+  "367": {
+   "ok": true,
+   "reason": "ok",
+   "name": "REV'N Action (720p) [Geo-blocked]",
+   "group": "Sports & Football"
+  },
+  "358": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Realitatea Sportiva (720p)",
+   "group": "Sports & Football"
+  },
+  "365": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Red Bull TV UK (1080p)",
+   "group": "Sports & Football"
+  },
+  "368": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Right Now TV (720p)",
+   "group": "Sports & Football"
+  },
+  "375": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Sharjah Sports (1080p) [Geo-blocked]",
+   "group": "Sports & Football"
+  },
+  "366": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Red Bull TV US (1080p)",
+   "group": "Sports & Football"
+  },
+  "374": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Shandong TV Sports Channel (1080p) [Geo-blocked]",
+   "group": "Sports & Football"
+  },
+  "378": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Sky Racing 2 (720p) [Geo-blocked]",
+   "group": "Sports & Football"
+  },
+  "371": {
+   "ok": false,
+   "reason": "variant HTTP 404",
+   "name": "San Marino RTV Sport (720p)",
+   "group": "Sports & Football"
+  },
+  "379": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Sky Sport F1 (Germany)",
+   "group": "Sports & Football"
+  },
+  "372": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Setanta Sports 3 (1080p)",
+   "group": "Sports & Football"
+  },
+  "381": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Sky Sport Golf",
+   "group": "Sports & Football"
+  },
+  "373": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Setanta Sports+ Georgia (1080p)",
+   "group": "Sports & Football"
+  },
+  "382": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Sky Sport Mix",
+   "group": "Sports & Football"
+  },
+  "383": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Sky Sport News",
+   "group": "Sports & Football"
+  },
+  "384": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Sky Sport Tennis",
+   "group": "Sports & Football"
+  },
+  "386": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Sky Sports 1 (1080p)",
+   "group": "Sports & Football"
+  },
+  "387": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "Sky Sports 2 (1080p)",
+   "group": "Sports & Football"
+  },
+  "385": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Sky Sport Top Event",
+   "group": "Sports & Football"
+  },
+  "388": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "Sky Sports F1 (720p)",
+   "group": "Sports & Football"
+  },
+  "391": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "Sky Sports News (United Kingdom) (576p)",
+   "group": "Sports & Football"
+  },
+  "376": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "SKI TV (1080p) [Not 24/7]",
+   "group": "Sports & Football"
+  },
+  "392": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "Sky Sports NFL (720p)",
+   "group": "Sports & Football"
+  },
+  "380": {
+   "ok": false,
+   "reason": "HTTP 429",
+   "name": "Sky Sport F1 (Italy)",
+   "group": "Sports & Football"
+  },
+  "393": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Slopes TV (720p)",
+   "group": "Sports & Football"
+  },
+  "354": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Radio TV Serie A",
+   "group": "Sports & Football"
+  },
+  "395": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Spiler 1",
+   "group": "Sports & Football"
+  },
+  "396": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Spiler 2",
+   "group": "Sports & Football"
+  },
+  "390": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Sky Sports News (Ireland) (720p)",
+   "group": "Sports & Football"
+  },
+  "398": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Sport1 (Czech Republic) HD",
+   "group": "Sports & Football"
+  },
+  "397": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Sport1 (Czech Republic)",
+   "group": "Sports & Football"
+  },
+  "400": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Sport 1 (Hungary)",
+   "group": "Sports & Football"
+  },
+  "402": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Sport2",
+   "group": "Sports & Football"
+  },
+  "401": {
+   "ok": false,
+   "reason": "HTTP 400",
+   "name": "Sport 1 (Slovakia)",
+   "group": "Sports & Football"
+  },
+  "403": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Sport2 HD",
+   "group": "Sports & Football"
+  },
+  "394": {
+   "ok": true,
+   "reason": "ok",
+   "name": "SOS Kanal Plus (1080p)",
+   "group": "Sports & Football"
+  },
+  "404": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Sport 2 (Hungary)",
+   "group": "Sports & Football"
+  },
+  "405": {
+   "ok": false,
+   "reason": "HTTP 400",
+   "name": "Sport 2 (Slovakia)",
+   "group": "Sports & Football"
+  },
+  "399": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Sport1 (Germany) (540p)",
+   "group": "Sports & Football"
+  },
+  "407": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Sport (Slovakia) (1080p)",
+   "group": "Sports & Football"
+  },
+  "377": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Sky Racing 1 (720p)",
+   "group": "Sports & Football"
+  },
+  "408": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Sport Extra (576p)",
+   "group": "Sports & Football"
+  },
+  "406": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Sport (Kyrgyzstan) (480p) [Not 24/7]",
+   "group": "Sports & Football"
+  },
+  "409": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Sport Total FM (576i)",
+   "group": "Sports & Football"
+  },
+  "415": {
+   "ok": false,
+   "reason": "HTTP 400",
+   "name": "Sport TV (1080p)",
+   "group": "Sports & Football"
+  },
+  "244": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "KHL (720p)",
+   "group": "Sports & Football"
+  },
+  "248": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "L1 (1080p)",
+   "group": "Sports & Football"
+  },
+  "418": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Sportitalia 24 (720p) [Geo-blocked]",
+   "group": "Sports & Football"
+  },
+  "240": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Jiangsu Sports & Leisure Channel (576p)",
+   "group": "Sports & Football"
+  },
+  "417": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Sport+ Qazaqstan (1080p)",
+   "group": "Sports & Football"
+  },
+  "420": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Sportitalia Motori (720p) [Geo-blocked]",
+   "group": "Sports & Football"
+  },
+  "253": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Loverseny kozvetites (420p)",
+   "group": "Sports & Football"
+  },
+  "421": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Sportitalia Solocalcio (1080p)",
+   "group": "Sports & Football"
+  },
+  "423": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Sports First TV (1080p)",
+   "group": "Sports & Football"
+  },
+  "261": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Match4 (1080p)",
+   "group": "Sports & Football"
+  },
+  "262": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Match! Arena (720p)",
+   "group": "Sports & Football"
+  },
+  "263": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Match! Boets (576p)",
+   "group": "Sports & Football"
+  },
+  "264": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Match! Igra (720p)",
+   "group": "Sports & Football"
+  },
+  "427": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "SporTV 2 (1080p)",
+   "group": "Sports & Football"
+  },
+  "428": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "SporTV 3 (1080p)",
+   "group": "Sports & Football"
+  },
+  "425": {
+   "ok": true,
+   "reason": "ok",
+   "name": "SportsGrid (1080p)",
+   "group": "Sports & Football"
+  },
+  "424": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Sports Television (1080p) [Not 24/7]",
+   "group": "Sports & Football"
+  },
+  "429": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "Sporty TV",
+   "group": "Sports & Football"
+  },
+  "267": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Match! Strana (720p)",
+   "group": "Sports & Football"
+  },
+  "268": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Match! Ultra (1080p)",
+   "group": "Sports & Football"
+  },
+  "434": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Strongman (720p)",
+   "group": "Sports & Football"
+  },
+  "431": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Stadium (1080p)",
+   "group": "Sports & Football"
+  },
+  "436": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Strongman Champions League (1080p)",
+   "group": "Sports & Football"
+  },
+  "435": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Strongman UK (720p)",
+   "group": "Sports & Football"
+  },
+  "437": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "SuperTennis",
+   "group": "Sports & Football"
+  },
+  "439": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Swerve Combat (1080p)",
+   "group": "Sports & Football"
+  },
+  "441": {
+   "ok": true,
+   "reason": "ok",
+   "name": "T Sports 7 (240p)",
+   "group": "Sports & Football"
+  },
+  "438": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Suspilne. Sport [Geo-blocked]",
+   "group": "Sports & Football"
+  },
+  "440": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Swerve Sports (720p)",
+   "group": "Sports & Football"
+  },
+  "444": {
+   "ok": true,
+   "reason": "ok",
+   "name": "talkSPORT (1080p)",
+   "group": "Sports & Football"
+  },
+  "442": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "T Sports (1080p)",
+   "group": "Sports & Football"
+  },
+  "443": {
+   "ok": false,
+   "reason": "empty playlist",
+   "name": "Talent TV (720p)",
+   "group": "Sports & Football"
+  },
+  "278": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "MMA TV (576p)",
+   "group": "Sports & Football"
+  },
+  "432": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Star Sports Khel (1080p)",
+   "group": "Sports & Football"
+  },
+  "430": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "Sqala TV (720p)",
+   "group": "Sports & Football"
+  },
+  "445": {
+   "ok": true,
+   "reason": "ok",
+   "name": "TAP Sports (1080p) [Geo-blocked]",
+   "group": "Sports & Football"
+  },
+  "422": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Sportivnyy (1080p)",
+   "group": "Sports & Football"
+  },
+  "451": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Tennis Channel +2 (720p)",
+   "group": "Sports & Football"
+  },
+  "450": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Tennis Channel (1080p)",
+   "group": "Sports & Football"
+  },
+  "453": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Tigo Sports (Bolivia) (1080p)",
+   "group": "Sports & Football"
+  },
+  "455": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Tigo Sports+ (1280p)",
+   "group": "Sports & Football"
+  },
+  "454": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Tigo Sports (Honduras) (1080p)",
+   "group": "Sports & Football"
+  },
+  "456": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Tivibu Spor (1080p)",
+   "group": "Sports & Football"
+  },
+  "457": {
+   "ok": false,
+   "reason": "HTTP 401",
+   "name": "TJK TV 2 (1080p) [Not 24/7]",
+   "group": "Sports & Football"
+  },
+  "433": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Start Triumf (1080p)",
+   "group": "Sports & Football"
+  },
+  "459": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "TNT Sports (Argentina)",
+   "group": "Sports & Football"
+  },
+  "452": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "The Cycling Channel",
+   "group": "Sports & Football"
+  },
+  "461": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "TNT Sports (Chile) (480p)",
+   "group": "Sports & Football"
+  },
+  "447": {
+   "ok": false,
+   "reason": "segment HTTP 403",
+   "name": "Teledeporte (720p) [Geo-blocked]",
+   "group": "Sports & Football"
+  },
+  "463": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "TNT Sports Premium HD",
+   "group": "Sports & Football"
+  },
+  "286": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "MRTV Sports [Not 24/7]",
+   "group": "Sports & Football"
+  },
+  "305": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "One Golf (720p)",
+   "group": "Sports & Football"
+  },
+  "464": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Tour Spot TV (1280p) [Not 24/7]",
+   "group": "Sports & Football"
+  },
+  "462": {
+   "ok": true,
+   "reason": "ok (direct stream)",
+   "name": "TNT Sports Premium ArgentinaHD (1080p)",
+   "group": "Sports & Football"
+  },
+  "449": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Tennis Channel 2 (1080p)",
+   "group": "Sports & Football"
+  },
+  "470": {
+   "ok": true,
+   "reason": "ok",
+   "name": "TSN The Ocho (1080p)",
+   "group": "Sports & Football"
+  },
+  "460": {
+   "ok": true,
+   "reason": "ok (direct stream)",
+   "name": "TNT Sports (Argentina) SD (576p)",
+   "group": "Sports & Football"
+  },
+  "466": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Trace Sport Stars (1080p)",
+   "group": "Sports & Football"
+  },
+  "474": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "TV Cuatro 4.3 (1080p)",
+   "group": "Sports & Football"
+  },
+  "471": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Turf Movil (720p)",
+   "group": "Sports & Football"
+  },
+  "458": {
+   "ok": true,
+   "reason": "ok",
+   "name": "TJK TV (1080p)",
+   "group": "Sports & Football"
+  },
+  "465": {
+   "ok": true,
+   "reason": "ok",
+   "name": "TR Sport (480p)",
+   "group": "Sports & Football"
+  },
+  "473": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "TV 2 Sport",
+   "group": "Sports & Football"
+  },
+  "476": {
+   "ok": true,
+   "reason": "ok",
+   "name": "TVP Sport (720p)",
+   "group": "Sports & Football"
+  },
+  "477": {
+   "ok": true,
+   "reason": "ok",
+   "name": "TVR Sport (1440p)",
+   "group": "Sports & Football"
+  },
+  "467": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Trace Sport Stars SD",
+   "group": "Sports & Football"
+  },
+  "479": {
+   "ok": true,
+   "reason": "ok",
+   "name": "TVS Bowling Network (720p)",
+   "group": "Sports & Football"
+  },
+  "480": {
+   "ok": true,
+   "reason": "ok",
+   "name": "TVS Boxing (360p)",
+   "group": "Sports & Football"
+  },
+  "481": {
+   "ok": true,
+   "reason": "ok",
+   "name": "TVS Classic Sports (360p)",
+   "group": "Sports & Football"
+  },
+  "483": {
+   "ok": true,
+   "reason": "ok",
+   "name": "TVS Sports Bureau (720p)",
+   "group": "Sports & Football"
+  },
+  "482": {
+   "ok": true,
+   "reason": "ok",
+   "name": "TVS Sports (720p) [Not 24/7]",
+   "group": "Sports & Football"
+  },
+  "484": {
+   "ok": true,
+   "reason": "ok",
+   "name": "TVS Turbo (360p)",
+   "group": "Sports & Football"
+  },
+  "485": {
+   "ok": true,
+   "reason": "ok",
+   "name": "TVS Women Sports (720p)",
+   "group": "Sports & Football"
+  },
+  "486": {
+   "ok": true,
+   "reason": "ok",
+   "name": "TyC Sports (1080p)",
+   "group": "Sports & Football"
+  },
+  "488": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Unbeaten (1080p)",
+   "group": "Sports & Football"
+  },
+  "472": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Turkmenistan Sport (406p) [Not 24/7]",
+   "group": "Sports & Football"
+  },
+  "335": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Polsat Sport Fight",
+   "group": "Sports & Football"
+  },
+  "487": {
+   "ok": true,
+   "reason": "ok",
+   "name": "TyC Sports USA",
+   "group": "Sports & Football"
+  },
+  "469": {
+   "ok": false,
+   "reason": "segment HTTP 403",
+   "name": "TRT Spor Yildiz (1440p) [Geo-blocked]",
+   "group": "Sports & Football"
+  },
+  "495": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Vinx TV (1080p)",
+   "group": "Sports & Football"
+  },
+  "492": {
+   "ok": false,
+   "reason": "variant URLError",
+   "name": "Varzesh TV (1082p)",
+   "group": "Sports & Football"
+  },
+  "348": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "PTV Sports (1080p)",
+   "group": "Sports & Football"
+  },
+  "491": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "V Sport Golf",
+   "group": "Sports & Football"
+  },
+  "499": {
+   "ok": true,
+   "reason": "ok",
+   "name": "VTV Plus (1080p)",
+   "group": "Sports & Football"
+  },
+  "500": {
+   "ok": true,
+   "reason": "ok",
+   "name": "W-Sport",
+   "group": "Sports & Football"
+  },
+  "497": {
+   "ok": false,
+   "reason": "invalid variant playlist",
+   "name": "Volleyball (1080p)",
+   "group": "Sports & Football"
+  },
+  "369": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "RTSH Sport (1080p)",
+   "group": "Sports & Football"
+  },
+  "370": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Russian Extreme (576p)",
+   "group": "Sports & Football"
+  },
+  "503": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Willow Sports (1080p)",
+   "group": "Sports & Football"
+  },
+  "494": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Vinh Long TV 4 (720p)",
+   "group": "Sports & Football"
+  },
+  "506": {
+   "ok": true,
+   "reason": "ok",
+   "name": "World of Freesports (1080p)",
+   "group": "Sports & Football"
+  },
+  "507": {
+   "ok": true,
+   "reason": "ok",
+   "name": "World Poker Tour (1080p)",
+   "group": "Sports & Football"
+  },
+  "505": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Win+ Futbol (1080p)",
+   "group": "Sports & Football"
+  },
+  "508": {
+   "ok": true,
+   "reason": "ok",
+   "name": "World Poker Tour Germany",
+   "group": "Sports & Football"
+  },
+  "509": {
+   "ok": true,
+   "reason": "ok",
+   "name": "World Poker Tour Poland (1080p)",
+   "group": "Sports & Football"
+  },
+  "389": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Sky Sports Football",
+   "group": "Sports & Football"
+  },
+  "498": {
+   "ok": true,
+   "reason": "ok",
+   "name": "VTV6 (720p)",
+   "group": "Sports & Football"
+  },
+  "511": {
+   "ok": true,
+   "reason": "ok",
+   "name": "XFC TV (720p)",
+   "group": "Sports & Football"
+  },
+  "512": {
+   "ok": false,
+   "reason": "HTTP 204",
+   "name": "YES",
+   "group": "Sports & Football"
+  },
+  "504": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Win Sports (1080p)",
+   "group": "Sports & Football"
+  },
+  "510": {
+   "ok": true,
+   "reason": "ok",
+   "name": "World Poker Tour UK (1080p)",
+   "group": "Sports & Football"
+  },
+  "501": {
+   "ok": false,
+   "reason": "HTTP 503",
+   "name": "WAPA-TV 4.2 (720p) [Not 24/7]",
+   "group": "Sports & Football"
+  },
+  "514": {
+   "ok": true,
+   "reason": "ok",
+   "name": "13eme Rue (1080p)",
+   "group": "France"
+  },
+  "513": {
+   "ok": true,
+   "reason": "ok",
+   "name": "6ter (720p)",
+   "group": "France"
+  },
+  "515": {
+   "ok": true,
+   "reason": "ok",
+   "name": "AB1 (720p)",
+   "group": "France"
+  },
+  "517": {
+   "ok": true,
+   "reason": "ok",
+   "name": "ADN TV+ (720p)",
+   "group": "France"
+  },
+  "516": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Action (540p)",
+   "group": "France"
+  },
+  "496": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Vital Drive",
+   "group": "Sports & Football"
+  },
+  "520": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Air Connect TV (576p)",
+   "group": "France"
+  },
+  "521": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Alerte a Malibu",
+   "group": "France"
+  },
+  "523": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Animaux (720p)",
+   "group": "France"
+  },
+  "410": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Sport TV1",
+   "group": "Sports & Football"
+  },
+  "519": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Africa 24 English (1080p)",
+   "group": "France"
+  },
+  "411": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Sport TV2",
+   "group": "Sports & Football"
+  },
+  "412": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Sport TV5",
+   "group": "Sports & Football"
+  },
+  "522": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Alpe d'Huez TV (720p) [Not 24/7]",
+   "group": "France"
+  },
+  "526": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Automoto la chaine (720p)",
+   "group": "France"
+  },
+  "518": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Africa 24 (1080p)",
+   "group": "France"
+  },
+  "413": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Sport TV6",
+   "group": "Sports & Football"
+  },
+  "527": {
+   "ok": true,
+   "reason": "ok",
+   "name": "BFM2 (1080p)",
+   "group": "France"
+  },
+  "529": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "BFM Business (1080p)",
+   "group": "France"
+  },
+  "528": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "BFM Alsace (1080p)",
+   "group": "France"
+  },
+  "536": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "BFM Marseille (1080p)",
+   "group": "France"
+  },
+  "533": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "BFM Grand Lille (1080p)",
+   "group": "France"
+  },
+  "535": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "BFM Lyon (1080p)",
+   "group": "France"
+  },
+  "531": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "BFM DICI Alpes du Sud (1080p)",
+   "group": "France"
+  },
+  "534": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "BFM Grand Littoral (1080p)",
+   "group": "France"
+  },
+  "532": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "BFM DICI Haute-Provence (1080p)",
+   "group": "France"
+  },
+  "530": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "BFM Cote d'Azur (1080p)",
+   "group": "France"
+  },
+  "543": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "BTL TV (Netherlands) (1080p)",
+   "group": "France"
+  },
+  "414": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Sport TV7",
+   "group": "Sports & Football"
+  },
+  "537": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "BFM Normandie (1080p)",
+   "group": "France"
+  },
+  "538": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "BFM Tech & Co (1080p)",
+   "group": "France"
+  },
+  "540": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "BFM Var (1080p)",
+   "group": "France"
+  },
+  "545": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Caillou",
+   "group": "France"
+  },
+  "549": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Cine 666 by Pluto TV",
+   "group": "France"
+  },
+  "539": {
+   "ok": true,
+   "reason": "ok",
+   "name": "BFM TV (1080p)",
+   "group": "France"
+  },
+  "550": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Cine Action by Pluto TV",
+   "group": "France"
+  },
+  "416": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Sport TV+",
+   "group": "Sports & Football"
+  },
+  "541": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Boomerang (France) HD (720p)",
+   "group": "France"
+  },
+  "554": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Cine Horreur by Pluto TV",
+   "group": "France"
+  },
+  "544": {
+   "ok": true,
+   "reason": "ok",
+   "name": "C Star (720p)",
+   "group": "France"
+  },
+  "555": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Cine Nanar (1080p)",
+   "group": "France"
+  },
+  "548": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Chasse & Peche (540p)",
+   "group": "France"
+  },
+  "557": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Cine Romance by Pluto TV",
+   "group": "France"
+  },
+  "547": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Cannes Lerins TV (1080p)",
+   "group": "France"
+  },
+  "551": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Cine by Pluto TV",
+   "group": "France"
+  },
+  "552": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Cine Catastrophe by Pluto TV",
+   "group": "France"
+  },
+  "546": {
+   "ok": false,
+   "reason": "HTTP 429",
+   "name": "Canal J (1080p)",
+   "group": "France"
+  },
+  "556": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Cine Retro by Pluto TV",
+   "group": "France"
+  },
+  "558": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Cine Sci-Fi by Pluto TV",
+   "group": "France"
+  },
+  "553": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Cine d'Asie by Pluto TV",
+   "group": "France"
+  },
+  "559": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Cine Thrillers by Pluto TV",
+   "group": "France"
+  },
+  "542": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Brionnais TV (720p)",
+   "group": "France"
+  },
+  "560": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Cine Western (France) (1080p)",
+   "group": "France"
+  },
+  "571": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Detective Conan France (720p)",
+   "group": "France"
+  },
+  "565": {
+   "ok": true,
+   "reason": "ok",
+   "name": "CNEWS PRIME (1080p)",
+   "group": "France"
+  },
+  "561": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Cine Western by Pluto TV",
+   "group": "France"
+  },
+  "574": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Dossiers FBI",
+   "group": "France"
+  },
+  "567": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Comedy Central (France) (720p)",
+   "group": "France"
+  },
+  "569": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Crime District (540p)",
+   "group": "France"
+  },
+  "568": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Comedy Central (France) HD (720p)",
+   "group": "France"
+  },
+  "524": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Antenne Reunion (720p) [Not 24/7]",
+   "group": "France"
+  },
+  "562": {
+   "ok": false,
+   "reason": "HTTP 429",
+   "name": "Cine+ Classic (1080p)",
+   "group": "France"
+  },
+  "576": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Euronews French (720p)",
+   "group": "France"
+  },
+  "566": {
+   "ok": false,
+   "reason": "HTTP 429",
+   "name": "Comedie+ (1080p)",
+   "group": "France"
+  },
+  "579": {
+   "ok": true,
+   "reason": "ok",
+   "name": "FashionTV Paris L'Original (1080p)",
+   "group": "France"
+  },
+  "575": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Emotion L (1080p)",
+   "group": "France"
+  },
+  "580": {
+   "ok": true,
+   "reason": "ok",
+   "name": "FashionTV Secrets (1080p)",
+   "group": "France"
+  },
+  "419": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Sportitalia (1080p)",
+   "group": "Sports & Football"
+  },
+  "577": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Europe 1 TV (1080p)",
+   "group": "France"
+  },
+  "563": {
+   "ok": false,
+   "reason": "HTTP 504",
+   "name": "Clubbing TV France",
+   "group": "France"
+  },
+  "578": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Evandis Gospel TV (1080p)",
+   "group": "France"
+  },
+  "572": {
+   "ok": false,
+   "reason": "HTTP 429",
+   "name": "Disney Channel (France)",
+   "group": "France"
+  },
+  "590": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Frequence Novelas (1080p)",
+   "group": "France"
+  },
+  "581": {
+   "ok": true,
+   "reason": "ok",
+   "name": "France 2 (1080p)",
+   "group": "France"
+  },
+  "582": {
+   "ok": true,
+   "reason": "ok",
+   "name": "France 3 (1080p)",
+   "group": "France"
+  },
+  "426": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "SportsMax News (1080p)",
+   "group": "Sports & Football"
+  },
+  "570": {
+   "ok": true,
+   "reason": "ok",
+   "name": "DBM TV (1080p)",
+   "group": "France"
+  },
+  "583": {
+   "ok": true,
+   "reason": "ok",
+   "name": "France 3 Cote d'Azur (720p)",
+   "group": "France"
+  },
+  "593": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Gulli (1080p)",
+   "group": "France"
+  },
+  "564": {
+   "ok": true,
+   "reason": "ok",
+   "name": "CNews (1080p)",
+   "group": "France"
+  },
+  "586": {
+   "ok": true,
+   "reason": "ok",
+   "name": "France 5 (1080p)",
+   "group": "France"
+  },
+  "592": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Gong (1080p)",
+   "group": "France"
+  },
+  "598": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Inazuma Eleven",
+   "group": "France"
+  },
+  "601": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "Investigation Discovery (France)",
+   "group": "France"
+  },
+  "602": {
+   "ok": false,
+   "reason": "HTTP 400",
+   "name": "KTO (404p) [Not 24/7]",
+   "group": "France"
+  },
+  "597": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "ILTV (720p)",
+   "group": "France"
+  },
+  "588": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Franceinfo (720p)",
+   "group": "France"
+  },
+  "585": {
+   "ok": true,
+   "reason": "ok",
+   "name": "France 4 (1080p)",
+   "group": "France"
+  },
+  "599": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Into Crime (1080p)",
+   "group": "France"
+  },
+  "606": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Le Figaro TV Ile-de-France (1080p)",
+   "group": "France"
+  },
+  "595": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Helene et les garcons",
+   "group": "France"
+  },
+  "608": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Les Annees fac",
+   "group": "France"
+  },
+  "596": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Histoire TV (720p)",
+   "group": "France"
+  },
+  "609": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Les filles d'a cote",
+   "group": "France"
+  },
+  "600": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Investigation by Pluto TV",
+   "group": "France"
+  },
+  "605": {
+   "ok": true,
+   "reason": "ok",
+   "name": "LCP (720p)",
+   "group": "France"
+  },
+  "594": {
+   "ok": true,
+   "reason": "ok",
+   "name": "HANDICAP TV",
+   "group": "France"
+  },
+  "613": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "M6 HD (1080p)",
+   "group": "France"
+  },
+  "603": {
+   "ok": true,
+   "reason": "ok",
+   "name": "LCI (1080p)",
+   "group": "France"
+  },
+  "612": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Louis La Brocante",
+   "group": "France"
+  },
+  "607": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Le miracle de l'amour",
+   "group": "France"
+  },
+  "617": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "MCM Pop",
+   "group": "France"
+  },
+  "468": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "TRT Spor (720p)",
+   "group": "Sports & Football"
+  },
+  "448": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Ten Sports Pakistan",
+   "group": "Sports & Football"
+  },
+  "618": {
+   "ok": true,
+   "reason": "ok",
+   "name": "MCM Top (France) (576p)",
+   "group": "France"
+  },
+  "614": {
+   "ok": true,
+   "reason": "ok",
+   "name": "M6 SD (1080p)",
+   "group": "France"
+  },
+  "621": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Mezzo",
+   "group": "France"
+  },
+  "610": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Les Nouveaux Detectives",
+   "group": "France"
+  },
+  "623": {
+   "ok": false,
+   "reason": "invalid playlist",
+   "name": "Monte Carlo Digital Television (1080p)",
+   "group": "France"
+  },
+  "615": {
+   "ok": true,
+   "reason": "ok",
+   "name": "M6 Music (1080p)",
+   "group": "France"
+  },
+  "624": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Moselle TV (720p) [Not 24/7]",
+   "group": "France"
+  },
+  "591": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Generations TV (576p)",
+   "group": "France"
+  },
+  "616": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Mangas (720p)",
+   "group": "France"
+  },
+  "626": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Mr Bean Animated FR (1080p)",
+   "group": "France"
+  },
+  "628": {
+   "ok": true,
+   "reason": "ok",
+   "name": "MTV CLASSICS",
+   "group": "France"
+  },
+  "620": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Melody (720p)",
+   "group": "France"
+  },
+  "631": {
+   "ok": true,
+   "reason": "ok",
+   "name": "NatureTime France (1080p)",
+   "group": "France"
+  },
+  "619": {
+   "ok": true,
+   "reason": "ok",
+   "name": "MDL (720p)",
+   "group": "France"
+  },
+  "625": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Motorvision+ (720p)",
+   "group": "France"
+  },
+  "627": {
+   "ok": true,
+   "reason": "ok",
+   "name": "MTV (France) (720p)",
+   "group": "France"
+  },
+  "630": {
+   "ok": true,
+   "reason": "ok",
+   "name": "MyZen TV (720p)",
+   "group": "France"
+  },
+  "637": {
+   "ok": true,
+   "reason": "ok",
+   "name": "One Piece FR",
+   "group": "France"
+  },
+  "632": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Nickelodeon (France) (720p)",
+   "group": "France"
+  },
+  "633": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Nickelodeon Junior (720p)",
+   "group": "France"
+  },
+  "634": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Nicktoons (France) (720p)",
+   "group": "France"
+  },
+  "640": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Pluto TV 90's Classics",
+   "group": "France"
+  },
+  "635": {
+   "ok": true,
+   "reason": "ok",
+   "name": "NOVO19 (720p)",
+   "group": "France"
+  },
+  "629": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Museum TV French [Geo-blocked]",
+   "group": "France"
+  },
+  "643": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Pluto TV Aventure",
+   "group": "France"
+  },
+  "642": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Pluto TV ANIME GO!",
+   "group": "France"
+  },
+  "646": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Pluto TV Comedies Cultes",
+   "group": "France"
+  },
+  "638": {
+   "ok": true,
+   "reason": "ok",
+   "name": "P2M TV (720p)",
+   "group": "France"
+  },
+  "647": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Pluto TV Cuisine",
+   "group": "France"
+  },
+  "639": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Paris Premiere (720p)",
+   "group": "France"
+  },
+  "648": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Pluto TV Dating (720p)",
+   "group": "France"
+  },
+  "641": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Pluto TV Animaux",
+   "group": "France"
+  },
+  "650": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Pluto TV Histoire (720p)",
+   "group": "France"
+  },
+  "649": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Pluto TV French Collection",
+   "group": "France"
+  },
+  "653": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Pluto TV Polar",
+   "group": "France"
+  },
+  "644": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Pluto TV Brigade Criminelle",
+   "group": "France"
+  },
+  "654": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Pluto TV Retro Toons",
+   "group": "France"
+  },
+  "655": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Pluto TV Series Fantastiques",
+   "group": "France"
+  },
+  "656": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Pluto TV Super Kids",
+   "group": "France"
+  },
+  "645": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Pluto TV Comedie",
+   "group": "France"
+  },
+  "636": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "NRJ Hits",
+   "group": "France"
+  },
+  "651": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Pluto TV Inside",
+   "group": "France"
+  },
+  "661": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Qwest TV Jazz & Beyond (1080p)",
+   "group": "France"
+  },
+  "657": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Pluto TV Teen FR (720p)",
+   "group": "France"
+  },
+  "652": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Pluto TV Kids Classics FR (720p)",
+   "group": "France"
+  },
+  "659": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Pluto TV Toons FR (720p)",
+   "group": "France"
+  },
+  "478": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "TVRI Sport (1080p)",
+   "group": "Sports & Football"
+  },
+  "663": {
+   "ok": true,
+   "reason": "ok",
+   "name": "RMC Life (1080p)",
+   "group": "France"
+  },
+  "658": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Pluto TV Telerealite France",
+   "group": "France"
+  },
+  "662": {
+   "ok": true,
+   "reason": "ok",
+   "name": "RMC Decouverte (1080p)",
+   "group": "France"
+  },
+  "669": {
+   "ok": true,
+   "reason": "ok",
+   "name": "ScreamIN (1080p)",
+   "group": "France"
+  },
+  "666": {
+   "ok": true,
+   "reason": "ok",
+   "name": "RTL9 (720p)",
+   "group": "France"
+  },
+  "667": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Science & Vie TV (720p)",
+   "group": "France"
+  },
+  "668": {
+   "ok": true,
+   "reason": "ok",
+   "name": "SciFi",
+   "group": "France"
+  },
+  "672": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Sony One Blacklist (1080p)",
+   "group": "France"
+  },
+  "490": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "USA Network (720p)",
+   "group": "Sports & Football"
+  },
+  "677": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Syfy",
+   "group": "France"
+  },
+  "670": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Serie Club (720p)",
+   "group": "France"
+  },
+  "673": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Sony One Favoris (1080p)",
+   "group": "France"
+  },
+  "671": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Series by Pluto TV",
+   "group": "France"
+  },
+  "678": {
+   "ok": true,
+   "reason": "ok",
+   "name": "T18 (1080p)",
+   "group": "France"
+  },
+  "674": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Sony One Hits Action (1080p)",
+   "group": "France"
+  },
+  "664": {
+   "ok": true,
+   "reason": "ok",
+   "name": "RMC Story (1080p)",
+   "group": "France"
+  },
+  "493": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "viju+ Sport (576p)",
+   "group": "Sports & Football"
+  },
+  "660": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Puissance TV",
+   "group": "France"
+  },
+  "685": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "TiVi5 Monde [Geo-blocked]",
+   "group": "France"
+  },
+  "675": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Sony One Hits Comedie (1080p)",
+   "group": "France"
+  },
+  "489": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "UPL.TV",
+   "group": "Sports & Football"
+  },
+  "680": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "TeleGohelle",
+   "group": "France"
+  },
+  "679": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Tebeo TV (576i)",
+   "group": "France"
+  },
+  "688": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Tout le monde deteste Chris",
+   "group": "France"
+  },
+  "687": {
+   "ok": true,
+   "reason": "ok",
+   "name": "TMC HD (1080p) [Geo-blocked]",
+   "group": "France"
+  },
+  "691": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Trace Afrikora (1080p)",
+   "group": "France"
+  },
+  "682": {
+   "ok": true,
+   "reason": "ok",
+   "name": "TF1 (1080p)",
+   "group": "France"
+  },
+  "683": {
+   "ok": true,
+   "reason": "ok",
+   "name": "TF1 Series Films (1080p)",
+   "group": "France"
+  },
+  "681": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Teva (720p)",
+   "group": "France"
+  },
+  "692": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Trace Ayiti (1080p)",
+   "group": "France"
+  },
+  "684": {
+   "ok": true,
+   "reason": "ok",
+   "name": "TFX (1080p)",
+   "group": "France"
+  },
+  "676": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Sud1ere (1080p)",
+   "group": "France"
+  },
+  "690": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Trace Africa (1080p)",
+   "group": "France"
+  },
+  "686": {
+   "ok": true,
+   "reason": "ok",
+   "name": "TMC (1080p)",
+   "group": "France"
+  },
+  "689": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Toute l'Histoire (720p)",
+   "group": "France"
+  },
+  "665": {
+   "ok": true,
+   "reason": "ok",
+   "name": "RT France (1080p) [Geo-blocked]",
+   "group": "France"
+  },
+  "699": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Trace Latina (1080p)",
+   "group": "France"
+  },
+  "695": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Trace Caribbean (1080p)",
+   "group": "France"
+  },
+  "694": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Trace Brazuca HD (1080p)",
+   "group": "France"
+  },
+  "611": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "Littoral FM TV (720p)",
+   "group": "France"
+  },
+  "706": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Trace Vanilla Islands (1080p)",
+   "group": "France"
+  },
+  "704": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Trace Urban (1080p)",
+   "group": "France"
+  },
+  "700": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Trace Mboa (1080p)",
+   "group": "France"
+  },
+  "711": {
+   "ok": false,
+   "reason": "HTTP 401",
+   "name": "TV5Monde Info (1080p)",
+   "group": "France"
+  },
+  "708": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "Turbo (720p)",
+   "group": "France"
+  },
+  "707": {
+   "ok": true,
+   "reason": "ok",
+   "name": "True Crime by Pluto TV",
+   "group": "France"
+  },
+  "693": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Trace Brazuca (1090p)",
+   "group": "France"
+  },
+  "714": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "TV78 (720p)",
+   "group": "France"
+  },
+  "698": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Trace Kitoko (1080p)",
+   "group": "France"
+  },
+  "710": {
+   "ok": true,
+   "reason": "ok",
+   "name": "TV5Monde France Belgium Switzerland Monaco (720p)",
+   "group": "France"
+  },
+  "502": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Willow (720p)",
+   "group": "Sports & Football"
+  },
+  "719": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "TVR (France) (720p)",
+   "group": "France"
+  },
+  "717": {
+   "ok": true,
+   "reason": "ok",
+   "name": "TV Monaco (1080p)",
+   "group": "France"
+  },
+  "701": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Trace Muzika (1080p)",
+   "group": "France"
+  },
+  "715": {
+   "ok": true,
+   "reason": "ok",
+   "name": "TV Alsace (1080p)",
+   "group": "France"
+  },
+  "709": {
+   "ok": true,
+   "reason": "ok",
+   "name": "TV3V (720p)",
+   "group": "France"
+  },
+  "718": {
+   "ok": true,
+   "reason": "ok",
+   "name": "TV Mulhouse (1080p)",
+   "group": "France"
+  },
+  "713": {
+   "ok": true,
+   "reason": "ok",
+   "name": "TV7 Colmar (576p)",
+   "group": "France"
+  },
+  "702": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Trace Mziki (1080p)",
+   "group": "France"
+  },
+  "716": {
+   "ok": true,
+   "reason": "ok",
+   "name": "TV Breizh (720p)",
+   "group": "France"
+  },
+  "697": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Trace Jama (1080p)",
+   "group": "France"
+  },
+  "696": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Trace Gospel (1080p)",
+   "group": "France"
+  },
+  "724": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "viaTelePaese (720p)",
+   "group": "France"
+  },
+  "730": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Zee One French (720p)",
+   "group": "France"
+  },
+  "703": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Trace Naija (1080p)",
+   "group": "France"
+  },
+  "722": {
+   "ok": true,
+   "reason": "ok",
+   "name": "ViaMatele (1080p)",
+   "group": "France"
+  },
+  "705": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Trace Urban HD (1080p)",
+   "group": "France"
+  },
+  "736": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "Al Maghribia (1080p)",
+   "group": "Morocco"
+  },
+  "732": {
+   "ok": true,
+   "reason": "ok",
+   "name": "2M (576p)",
+   "group": "Morocco"
+  },
+  "721": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Ushuaia TV (720p)",
+   "group": "France"
+  },
+  "731": {
+   "ok": true,
+   "reason": "ok",
+   "name": "zenith (1080p)",
+   "group": "France"
+  },
+  "726": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Voyages & Saveurs (720p)",
+   "group": "France"
+  },
+  "725": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Vosges TV (576p) [Not 24/7]",
+   "group": "France"
+  },
+  "733": {
+   "ok": true,
+   "reason": "ok",
+   "name": "2M Monde (360p)",
+   "group": "Morocco"
+  },
+  "727": {
+   "ok": true,
+   "reason": "ok",
+   "name": "W9 (1080p)",
+   "group": "France"
+  },
+  "728": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Walker Texas Ranger",
+   "group": "France"
+  },
+  "729": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Y'a que la verite qui compte",
+   "group": "France"
+  },
+  "734": {
+   "ok": true,
+   "reason": "ok",
+   "name": "2M Monde +1 (1080p)",
+   "group": "Morocco"
+  },
+  "738": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "CNA (Algeria) (360p) [Not 24/7]",
+   "group": "Morocco"
+  },
+  "746": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Amou Yazid TV (576p)",
+   "group": "Algeria"
+  },
+  "745": {
+   "ok": true,
+   "reason": "ok",
+   "name": "AL24 News",
+   "group": "Algeria"
+  },
+  "735": {
+   "ok": true,
+   "reason": "ok",
+   "name": "2M Monde HD",
+   "group": "Morocco"
+  },
+  "739": {
+   "ok": true,
+   "reason": "ok",
+   "name": "MBC 5 (1080p)",
+   "group": "Morocco"
+  },
+  "740": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Medi1TV Afrique (1080p)",
+   "group": "Morocco"
+  },
+  "741": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Medi1TV Arabic (1080p)",
+   "group": "Morocco"
+  },
+  "742": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Medi1TV Maghreb (1080p)",
+   "group": "Morocco"
+  },
+  "747": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Bahia TV (1080p)",
+   "group": "Algeria"
+  },
+  "748": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Echorouk News (1080p)",
+   "group": "Algeria"
+  },
+  "744": {
+   "ok": true,
+   "reason": "ok",
+   "name": "4Kids TV (1080p)",
+   "group": "Algeria"
+  },
+  "750": {
+   "ok": true,
+   "reason": "ok",
+   "name": "El Bilad TV (1080p)",
+   "group": "Algeria"
+  },
+  "723": {
+   "ok": false,
+   "reason": "HTTP 502",
+   "name": "ViaOccitanie (540p) [Not 24/7]",
+   "group": "France"
+  },
+  "749": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Echorouk TV (1080p)",
+   "group": "Algeria"
+  },
+  "752": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Ennahar TV (1080p)",
+   "group": "Algeria"
+  },
+  "743": {
+   "ok": true,
+   "reason": "ok",
+   "name": "StoryChannel TV (720p)",
+   "group": "Morocco"
+  },
+  "753": {
+   "ok": true,
+   "reason": "ok",
+   "name": "One TV (Algeria) (1080p)",
+   "group": "Algeria"
+  },
+  "756": {
+   "ok": true,
+   "reason": "ok",
+   "name": "3ABN French (720p)",
+   "group": "French Language"
+  },
+  "755": {
+   "ok": true,
+   "reason": "ok",
+   "name": "TV2 (Algeria) (1080p)",
+   "group": "Algeria"
+  },
+  "762": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "A12 TV",
+   "group": "French Language"
+  },
+  "765": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Africanews French (720p)",
+   "group": "French Language"
+  },
+  "754": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Qudsuna TV (1080i)",
+   "group": "Algeria"
+  },
+  "767": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "Afrique54 TV (720p)",
+   "group": "French Language"
+  },
+  "737": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Chada TV (720p)",
+   "group": "Morocco"
+  },
+  "769": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "Afro Magic Channel",
+   "group": "French Language"
+  },
+  "759": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "A2i Naija (720p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "768": {
+   "ok": false,
+   "reason": "variant HTTP 403",
+   "name": "Afrique Media (720p)",
+   "group": "French Language"
+  },
+  "525": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "arte (France) (1080p)",
+   "group": "France"
+  },
+  "751": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Elwatania TV (1080i)",
+   "group": "Algeria"
+  },
+  "766": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Afrik Info TV",
+   "group": "French Language"
+  },
+  "772": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Ahlou Sunnah TV",
+   "group": "French Language"
+  },
+  "770": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Afroculture TV",
+   "group": "French Language"
+  },
+  "777": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "Balafon TV [Geo-blocked]",
+   "group": "French Language"
+  },
+  "758": {
+   "ok": true,
+   "reason": "ok",
+   "name": "A2i Music (720p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "763": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "AC TV (480p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "781": {
+   "ok": false,
+   "reason": "HTTP 400",
+   "name": "Bel RTL (1080p)",
+   "group": "French Language"
+  },
+  "771": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Afroturk TV (1080p)",
+   "group": "French Language"
+  },
+  "776": {
+   "ok": true,
+   "reason": "ok",
+   "name": "BabyFirst (720p)",
+   "group": "French Language"
+  },
+  "780": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Beb TV (720p)",
+   "group": "French Language"
+  },
+  "760": {
+   "ok": true,
+   "reason": "ok",
+   "name": "A2i Religion (720p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "761": {
+   "ok": true,
+   "reason": "ok",
+   "name": "A2i TV (1080p)",
+   "group": "French Language"
+  },
+  "783": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Benin TV Junior (720p)",
+   "group": "French Language"
+  },
+  "789": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Bruzz (720p)",
+   "group": "French Language"
+  },
+  "778": {
+   "ok": true,
+   "reason": "ok",
+   "name": "BAM-TV (1080p)",
+   "group": "French Language"
+  },
+  "779": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Baraka Television (720p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "775": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "ATV (Guinea) (400p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "788": {
+   "ok": true,
+   "reason": "ok",
+   "name": "BPX TV Radio (720p)",
+   "group": "French Language"
+  },
+  "785": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Bob l'eponge (720p)",
+   "group": "French Language"
+  },
+  "795": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Canal Z (1080p)",
+   "group": "French Language"
+  },
+  "784": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Benin Web TV (720p)",
+   "group": "French Language"
+  },
+  "796": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Canal Zoom [Geo-blocked]",
+   "group": "French Language"
+  },
+  "792": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Canaf54 TV (480p)",
+   "group": "French Language"
+  },
+  "793": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Canal 3 (Burkina Faso)",
+   "group": "French Language"
+  },
+  "764": {
+   "ok": true,
+   "reason": "ok",
+   "name": "ACTV (Belgium) (504p)",
+   "group": "French Language"
+  },
+  "782": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Benie TV (720p)",
+   "group": "French Language"
+  },
+  "757": {
+   "ok": false,
+   "reason": "segment HTTP 401",
+   "name": "7 Info (1080p)",
+   "group": "French Language"
+  },
+  "790": {
+   "ok": true,
+   "reason": "ok",
+   "name": "BX1 (504p)",
+   "group": "French Language"
+  },
+  "802": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Cavi TV (1080p)",
+   "group": "French Language"
+  },
+  "805": {
+   "ok": false,
+   "reason": "invalid playlist",
+   "name": "Champion TV",
+   "group": "French Language"
+  },
+  "804": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "Chabiba TV (360p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "797": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Carac 1 (1080p)",
+   "group": "French Language"
+  },
+  "803": {
+   "ok": true,
+   "reason": "ok",
+   "name": "CGTN French (1080p)",
+   "group": "French Language"
+  },
+  "807": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Chine Merveille (1080p)",
+   "group": "French Language"
+  },
+  "810": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Couleur 3 (720p)",
+   "group": "French Language"
+  },
+  "800": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Carac 4 (1080p)",
+   "group": "French Language"
+  },
+  "794": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Canal 9 (Switzerland) (1080p)",
+   "group": "French Language"
+  },
+  "808": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "CNM TV (720p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "799": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Carac 3 (1080p)",
+   "group": "French Language"
+  },
+  "573": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Disney Jr. (France) (1080p)",
+   "group": "France"
+  },
+  "815": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "Dega TV (720p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "806": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Chandel TV (720p)",
+   "group": "French Language"
+  },
+  "811": {
+   "ok": false,
+   "reason": "empty playlist",
+   "name": "CRTV (Cameroon) (1080p)",
+   "group": "French Language"
+  },
+  "801": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Carac 5 (1080p)",
+   "group": "French Language"
+  },
+  "798": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Carac 2 (1080p)",
+   "group": "French Language"
+  },
+  "816": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Diaspora 24 [Geo-blocked]",
+   "group": "French Language"
+  },
+  "812": {
+   "ok": true,
+   "reason": "ok",
+   "name": "CRTV News (1080p)",
+   "group": "French Language"
+  },
+  "584": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "France 3 Lorraine (1080p)",
+   "group": "France"
+  },
+  "819": {
+   "ok": true,
+   "reason": "ok (direct stream)",
+   "name": "Disney Channel (Belgium)",
+   "group": "French Language"
+  },
+  "813": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "D3 TV (720p)",
+   "group": "French Language"
+  },
+  "826": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "Ecclesia TV (Ivory Coast)",
+   "group": "French Language"
+  },
+  "589": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Francophonie24 (1080p)",
+   "group": "France"
+  },
+  "814": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Daabaaru TV (1080p)",
+   "group": "French Language"
+  },
+  "820": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Dounia TV",
+   "group": "French Language"
+  },
+  "822": {
+   "ok": true,
+   "reason": "ok",
+   "name": "DRTV International",
+   "group": "French Language"
+  },
+  "825": {
+   "ok": true,
+   "reason": "ok",
+   "name": "EbS+ (1080p)",
+   "group": "French Language"
+  },
+  "824": {
+   "ok": true,
+   "reason": "ok",
+   "name": "EbS (1080p)",
+   "group": "French Language"
+  },
+  "821": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Dream Channel (1080p)",
+   "group": "French Language"
+  },
+  "832": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "Ev-tele (720p)",
+   "group": "French Language"
+  },
+  "827": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Eden TV (540p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "823": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Dynamic Gospel TV (480p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "604": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "LCI HD (1080p)",
+   "group": "France"
+  },
+  "835": {
+   "ok": true,
+   "reason": "ok",
+   "name": "EWTN (United States) Canada (720p)",
+   "group": "French Language"
+  },
+  "830": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Espoir TV (720p)",
+   "group": "French Language"
+  },
+  "791": {
+   "ok": true,
+   "reason": "ok",
+   "name": "CAM 10 TV (720p)",
+   "group": "French Language"
+  },
+  "836": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "Exploits TV",
+   "group": "French Language"
+  },
+  "829": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Espace TV (1080p)",
+   "group": "French Language"
+  },
+  "840": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "For You TV",
+   "group": "French Language"
+  },
+  "837": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "FashionTV (India) (576p)",
+   "group": "French Language"
+  },
+  "834": {
+   "ok": true,
+   "reason": "ok",
+   "name": "EVI TV (720p)",
+   "group": "French Language"
+  },
+  "833": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Evasion TV",
+   "group": "French Language"
+  },
+  "831": {
+   "ok": true,
+   "reason": "ok",
+   "name": "ETV (Guadeloupe) (1080p)",
+   "group": "French Language"
+  },
+  "847": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "Guide Love TV (720p)",
+   "group": "French Language"
+  },
+  "839": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Filinfo TV (720p)",
+   "group": "French Language"
+  },
+  "622": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Mezzo Live",
+   "group": "France"
+  },
+  "817": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Digital Channel (480p)",
+   "group": "French Language"
+  },
+  "844": {
+   "ok": true,
+   "reason": "ok",
+   "name": "GMD TV (1080p)",
+   "group": "French Language"
+  },
+  "848": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "Guinee TV1 (1080p)",
+   "group": "French Language"
+  },
+  "854": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Ici Radio-Canada Tele CBAFT-DT [Geo-blocked]",
+   "group": "French Language"
+  },
+  "828": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Esaie 45 Tele",
+   "group": "French Language"
+  },
+  "856": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Ici Radio-Canada Tele CBKFT-DT [Geo-blocked]",
+   "group": "French Language"
+  },
+  "857": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Ici Radio-Canada Tele CBLFT-DT [Geo-blocked]",
+   "group": "French Language"
+  },
+  "855": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Ici Radio-Canada Tele CBFT-DT (1080p) [Geo-blocked]",
+   "group": "French Language"
+  },
+  "851": {
+   "ok": true,
+   "reason": "ok",
+   "name": "HMI PROMZ NEWS (720p)",
+   "group": "French Language"
+  },
+  "846": {
+   "ok": true,
+   "reason": "ok",
+   "name": "GTV (Ghana) (540p)",
+   "group": "French Language"
+  },
+  "858": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Ici Radio-Canada Tele CBOFT-DT [Geo-blocked]",
+   "group": "French Language"
+  },
+  "861": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Ici Radio-Canada Tele CBWFT-DT [Geo-blocked]",
+   "group": "French Language"
+  },
+  "860": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Ici Radio-Canada Tele CBVT-DT [Geo-blocked]",
+   "group": "French Language"
+  },
+  "862": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Ici Radio-Canada Tele CBXFT-DT [Geo-blocked]",
+   "group": "French Language"
+  },
+  "859": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Ici Radio-Canada Tele CBUFT-DT [Geo-blocked]",
+   "group": "French Language"
+  },
+  "864": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Ici Radio-Canada Tele CKSH-DT [Geo-blocked]",
+   "group": "French Language"
+  },
+  "863": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Ici Radio-Canada Tele CJBR-DT [Geo-blocked]",
+   "group": "French Language"
+  },
+  "865": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Ici Radio-Canada Tele CKTM-DT [Geo-blocked]",
+   "group": "French Language"
+  },
+  "866": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Ici Radio-Canada Tele CKTV-DT [Geo-blocked]",
+   "group": "French Language"
+  },
+  "867": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Ici RDI (720p)",
+   "group": "French Language"
+  },
+  "838": {
+   "ok": true,
+   "reason": "ok",
+   "name": "FashionTV (Russia) (1080p)",
+   "group": "French Language"
+  },
+  "852": {
+   "ok": true,
+   "reason": "ok",
+   "name": "i24NEWS French (1080p)",
+   "group": "French Language"
+  },
+  "853": {
+   "ok": true,
+   "reason": "ok",
+   "name": "IBM Soul TV (1080p)",
+   "group": "French Language"
+  },
+  "845": {
+   "ok": true,
+   "reason": "ok",
+   "name": "GMS TV (1080p)",
+   "group": "French Language"
+  },
+  "871": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Instant Saga",
+   "group": "French Language"
+  },
+  "841": {
+   "ok": true,
+   "reason": "ok",
+   "name": "FreeTV Movies Feel Good",
+   "group": "French Language"
+  },
+  "849": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Haiti News Channel (1080p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "843": {
+   "ok": true,
+   "reason": "ok",
+   "name": "FUSION TV (1080p)",
+   "group": "French Language"
+  },
+  "874": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Ivoire Channel (720p)",
+   "group": "French Language"
+  },
+  "879": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "KassouaTV (720p)",
+   "group": "French Language"
+  },
+  "877": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Kajou TV (720p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "869": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Identite Tele Caraibes (548p)",
+   "group": "French Language"
+  },
+  "876": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Kaback TV (1080p)",
+   "group": "French Language"
+  },
+  "475": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "TVMatic Fight (720p)",
+   "group": "Sports & Football"
+  },
+  "885": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "LCN [Geo-blocked]",
+   "group": "French Language"
+  },
+  "872": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Iqraa Africa & Europe (1080p)",
+   "group": "French Language"
+  },
+  "873": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Iqraa Quran (1080p)",
+   "group": "French Language"
+  },
+  "878": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Kalac TV (1080p)",
+   "group": "French Language"
+  },
+  "850": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "HC2 TV",
+   "group": "French Language"
+  },
+  "884": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "LBFD RTV (1080p)",
+   "group": "French Language"
+  },
+  "890": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "LM TV French (720p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "886": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "Le Monde en 24h",
+   "group": "French Language"
+  },
+  "787": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Bouke (504p)",
+   "group": "French Language"
+  },
+  "587": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "France 24 (1080p)",
+   "group": "France"
+  },
+  "868": {
+   "ok": true,
+   "reason": "ok",
+   "name": "ICONE TV (1080p)",
+   "group": "French Language"
+  },
+  "891": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Lollywood HD TV",
+   "group": "French Language"
+  },
+  "887": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Le Nouveau Manager TV",
+   "group": "French Language"
+  },
+  "897": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Max TV (1080p)",
+   "group": "French Language"
+  },
+  "888": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Legislative Assembly of Ontario",
+   "group": "French Language"
+  },
+  "896": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Matele (1080p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "892": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Louga TV (480p)",
+   "group": "French Language"
+  },
+  "883": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Laura Dave Media TV (720p)",
+   "group": "French Language"
+  },
+  "900": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Miracle TV+ (720p)",
+   "group": "French Language"
+  },
+  "894": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Madras FM TV (1080p)",
+   "group": "French Language"
+  },
+  "875": {
+   "ok": false,
+   "reason": "segment HTTP 404",
+   "name": "JapanimTV (1080p)",
+   "group": "French Language"
+  },
+  "901": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Monaco Info (1080p)",
+   "group": "French Language"
+  },
+  "880": {
+   "ok": true,
+   "reason": "ok",
+   "name": "KC2 (720p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "905": {
+   "ok": true,
+   "reason": "ok",
+   "name": "MTA4 Africa (1080p)",
+   "group": "French Language"
+  },
+  "906": {
+   "ok": true,
+   "reason": "ok",
+   "name": "MTA5 Africa (1080p)",
+   "group": "French Language"
+  },
+  "895": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Mana Eglise Online (1080p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "911": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "Novela Channel (720p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "889": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Leman Bleu (1080p)",
+   "group": "French Language"
+  },
+  "913": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "NW Economie (576p)",
+   "group": "French Language"
+  },
+  "914": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "NW Info (576p)",
+   "group": "French Language"
+  },
+  "915": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "NW Magazine (576p)",
+   "group": "French Language"
+  },
+  "912": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "NTV (Ivory Coast) (1080p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "907": {
+   "ok": true,
+   "reason": "ok",
+   "name": "My TV Channel (720p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "916": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "One Nation TV (720p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "918": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "ORTM 1",
+   "group": "French Language"
+  },
+  "910": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Nouvelle Caledonie 1ere (1080p)",
+   "group": "French Language"
+  },
+  "919": {
+   "ok": true,
+   "reason": "ok",
+   "name": "OTV (Lebanon) (1080p)",
+   "group": "French Language"
+  },
+  "909": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Netalkole TV (720p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "921": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Play TV (Cameroon) (720p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "902": {
+   "ok": false,
+   "reason": "segment HTTP 404",
+   "name": "Montreal Greek TV (480p)",
+   "group": "French Language"
+  },
+  "925": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "QU4TRE Liege Media (1080p)",
+   "group": "French Language"
+  },
+  "926": {
+   "ok": false,
+   "reason": "HTTP 400",
+   "name": "Radio Contact (1080p)",
+   "group": "French Language"
+  },
+  "922": {
+   "ok": true,
+   "reason": "ok",
+   "name": "PLEX TV (720p)",
+   "group": "French Language"
+  },
+  "927": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Radio Tele 4VEH (720p)",
+   "group": "French Language"
+  },
+  "920": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Panafrican Media TV (480p)",
+   "group": "French Language"
+  },
+  "929": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Radio Tele Evangile Sans Limite (1080p)",
+   "group": "French Language"
+  },
+  "930": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Radio Tele Full Gospel (360p)",
+   "group": "French Language"
+  },
+  "932": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Radio Tele Hit (480p)",
+   "group": "French Language"
+  },
+  "931": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "Radio Tele Ginen (1080p)",
+   "group": "French Language"
+  },
+  "933": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "Radio Tele Kajou (480p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "712": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "TV5Monde Style",
+   "group": "France"
+  },
+  "935": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Radio Tele Puissance",
+   "group": "French Language"
+  },
+  "937": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "Radio Tele Wisdom (360p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "934": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Radio Tele Planet Compas (720p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "936": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Radio Tele Sentinel (720p)",
+   "group": "French Language"
+  },
+  "881": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Kemet TV",
+   "group": "French Language"
+  },
+  "923": {
+   "ok": false,
+   "reason": "variant HTTP 404",
+   "name": "Press TV French (1080p)",
+   "group": "French Language"
+  },
+  "720": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "TZiK [Not 24/7]",
+   "group": "France"
+  },
+  "870": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "Impact TV (Burkina Faso)",
+   "group": "French Language"
+  },
+  "842": {
+   "ok": false,
+   "reason": "variant HTTP 404",
+   "name": "Fun Vision (1080p)",
+   "group": "French Language"
+  },
+  "939": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Radio TV Basse-Terre (720p)",
+   "group": "French Language"
+  },
+  "946": {
+   "ok": true,
+   "reason": "ok",
+   "name": "RTH-TV1 (1080p)",
+   "group": "French Language"
+  },
+  "938": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Radio Television Shilo (720p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "945": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "RTB (360p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "948": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "RTI 1 (1080p)",
+   "group": "French Language"
+  },
+  "947": {
+   "ok": true,
+   "reason": "ok",
+   "name": "RTH-TV2 Gospel (720p)",
+   "group": "French Language"
+  },
+  "941": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Rhone TV (1080p) [Geo-blocked]",
+   "group": "French Language"
+  },
+  "944": {
+   "ok": true,
+   "reason": "ok",
+   "name": "RT JVA (720p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "943": {
+   "ok": true,
+   "reason": "ok",
+   "name": "RL PRO TV (480p)",
+   "group": "French Language"
+  },
+  "942": {
+   "ok": true,
+   "reason": "ok",
+   "name": "RHT Guadeloupe (720p)",
+   "group": "French Language"
+  },
+  "949": {
+   "ok": true,
+   "reason": "ok",
+   "name": "RTL Zwee (1080p)",
+   "group": "French Language"
+  },
+  "955": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "RTS Info (1080p)",
+   "group": "French Language"
+  },
+  "954": {
+   "ok": true,
+   "reason": "ok",
+   "name": "RTS 1 (Switzerland) (720p)",
+   "group": "French Language"
+  },
+  "904": {
+   "ok": false,
+   "reason": "segment HTTP 404",
+   "name": "MTA2 Europe (720p)",
+   "group": "French Language"
+  },
+  "956": {
+   "ok": true,
+   "reason": "ok",
+   "name": "RTVC (720p)",
+   "group": "French Language"
+  },
+  "953": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "RTNC (1080p)",
+   "group": "French Language"
+  },
+  "961": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Savoir media CFTU-DT (360p)",
+   "group": "French Language"
+  },
+  "950": {
+   "ok": true,
+   "reason": "ok",
+   "name": "RTNB Divertissement",
+   "group": "French Language"
+  },
+  "774": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Antenne A",
+   "group": "French Language"
+  },
+  "964": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "Serie Max (720p)",
+   "group": "French Language"
+  },
+  "903": {
+   "ok": false,
+   "reason": "segment HTTP 404",
+   "name": "MTA1 World (720p)",
+   "group": "French Language"
+  },
+  "960": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Savane TV",
+   "group": "French Language"
+  },
+  "966": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "SOS Docteur TV (480p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "951": {
+   "ok": true,
+   "reason": "ok",
+   "name": "RTNB TV",
+   "group": "French Language"
+  },
+  "968": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Speedline TV",
+   "group": "French Language"
+  },
+  "969": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Stingray Classica (1080p)",
+   "group": "French Language"
+  },
+  "773": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Amani TV (1080p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "972": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Tele Boston (480p)",
+   "group": "French Language"
+  },
+  "962": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Seneweb TV [Geo-blocked]",
+   "group": "French Language"
+  },
+  "959": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Saraounia TV",
+   "group": "French Language"
+  },
+  "786": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Boss Brothers TV (1080p)",
+   "group": "French Language"
+  },
+  "967": {
+   "ok": true,
+   "reason": "ok",
+   "name": "South Park En Francais",
+   "group": "French Language"
+  },
+  "976": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Tele MB (1080p)",
+   "group": "French Language"
+  },
+  "965": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Sophia TV Francais (720p)",
+   "group": "French Language"
+  },
+  "975": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Tele Louange (1080p)",
+   "group": "French Language"
+  },
+  "963": {
+   "ok": true,
+   "reason": "ok",
+   "name": "SenJeunes TV (480p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "980": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Tele Tchad (1080p)",
+   "group": "French Language"
+  },
+  "971": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Tal TV (1080p)",
+   "group": "French Language"
+  },
+  "983": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "TeleMusik Senegal (720p)",
+   "group": "French Language"
+  },
+  "979": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Tele Sahel (1080p)",
+   "group": "French Language"
+  },
+  "977": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Tele Pam (1080p)",
+   "group": "French Language"
+  },
+  "982": {
+   "ok": true,
+   "reason": "ok",
+   "name": "TeleMIX (720p)",
+   "group": "French Language"
+  },
+  "978": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Tele Peyi (720p)",
+   "group": "French Language"
+  },
+  "981": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Tele Zoukla",
+   "group": "French Language"
+  },
+  "984": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Telepace 2 (1080p)",
+   "group": "French Language"
+  },
+  "990": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "TNH (720p)",
+   "group": "French Language"
+  },
+  "985": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Telepace 4 (1080p)",
+   "group": "French Language"
+  },
+  "986": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Telesambre (504p)",
+   "group": "French Language"
+  },
+  "989": {
+   "ok": true,
+   "reason": "ok",
+   "name": "TMA (1080p)",
+   "group": "French Language"
+  },
+  "991": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "TR24 Television (720p)",
+   "group": "French Language"
+  },
+  "987": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Television Espoir 47 (720p)",
+   "group": "French Language"
+  },
+  "809": {
+   "ok": false,
+   "reason": "TimeoutError",
+   "name": "Congo Planet Television (1080p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "818": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Digital Congo TV",
+   "group": "French Language"
+  },
+  "998": {
+   "ok": true,
+   "reason": "ok",
+   "name": "TV5Monde Africa (720p)",
+   "group": "French Language"
+  },
+  "994": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Trace Urban Africa Franco (1080p)",
+   "group": "French Language"
+  },
+  "1000": {
+   "ok": true,
+   "reason": "ok",
+   "name": "TV5MONDE Chefs (1080p)",
+   "group": "French Language"
+  },
+  "992": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Trace Gospel Southern Africa (1080p)",
+   "group": "French Language"
+  },
+  "993": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Trace Ivoire (1080p)",
+   "group": "French Language"
+  },
+  "996": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Trace Urban Southern Africa (1080p)",
+   "group": "French Language"
+  },
+  "995": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Trace Urban Caribbean And Indian Ocean (1080p)",
+   "group": "French Language"
+  },
+  "446": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "TDM Sports (720p)",
+   "group": "Sports & Football"
+  },
+  "997": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Turkmenistan (406p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "999": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "TV5Monde Asia (1080p)",
+   "group": "French Language"
+  },
+  "1008": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "TV Lux (Belgium) (1080p)",
+   "group": "French Language"
+  },
+  "1009": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "TVA (Canada) CFTM-DT [Geo-blocked]",
+   "group": "French Language"
+  },
+  "1010": {
+   "ok": true,
+   "reason": "ok",
+   "name": "TVC Benin (720p)",
+   "group": "French Language"
+  },
+  "1011": {
+   "ok": false,
+   "reason": "HTTP 404",
+   "name": "TVCARiB (720p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "1012": {
+   "ok": true,
+   "reason": "ok",
+   "name": "TVCARiB Gospel (480p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "1013": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "TVcom (1080p)",
+   "group": "French Language"
+  },
+  "1006": {
+   "ok": true,
+   "reason": "ok",
+   "name": "TV Al Bayane (1080p)",
+   "group": "French Language"
+  },
+  "1007": {
+   "ok": true,
+   "reason": "ok",
+   "name": "TV Famille (720p)",
+   "group": "French Language"
+  },
+  "1014": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "TVM 3 (1080p)",
+   "group": "French Language"
+  },
+  "1017": {
+   "ok": false,
+   "reason": "HTTP 403",
+   "name": "Vedia (1080p)",
+   "group": "French Language"
+  },
+  "958": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Rwanda TV (480p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "882": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Kin24",
+   "group": "French Language"
+  },
+  "1019": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Zitata TV",
+   "group": "French Language"
+  },
+  "1016": {
+   "ok": true,
+   "reason": "ok",
+   "name": "Vatican Media (720p)",
+   "group": "French Language"
+  },
+  "893": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Luxe TV (1080p)",
+   "group": "French Language"
+  },
+  "898": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "MCM Top (Russia) (576p)",
+   "group": "French Language"
+  },
+  "899": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Mikuba TV (480p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "917": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "ONE-TV (720p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "1018": {
+   "ok": false,
+   "reason": "HTTP 502",
+   "name": "ViaATV (1080p) [Geo-blocked]",
+   "group": "French Language"
+  },
+  "924": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "PSTV HD (480p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "928": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Radio Tele Amen FM (360p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "940": {
+   "ok": false,
+   "reason": "TimeoutError",
+   "name": "Reflet TV (1080p)",
+   "group": "French Language"
+  },
+  "952": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "RTNC 3",
+   "group": "French Language"
+  },
+  "957": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "RTVS1",
+   "group": "French Language"
+  },
+  "970": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "SunuLabel TV (480p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "973": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Tele Congo (720p)",
+   "group": "French Language"
+  },
+  "974": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Tele Haiti (1088p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "988": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "TM1 TV (360p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "1001": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "TV5Monde Europe (1080p)",
+   "group": "French Language"
+  },
+  "1002": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "TV5Monde Latin America (720p)",
+   "group": "French Language"
+  },
+  "1003": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "TV5Monde Pacific",
+   "group": "French Language"
+  },
+  "1004": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "TV5 Quebec Canada (1080p)",
+   "group": "French Language"
+  },
+  "1005": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "TV5 Unis",
+   "group": "French Language"
+  },
+  "1015": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "TVT (Togo) (720p) [Not 24/7]",
+   "group": "French Language"
+  },
+  "908": {
+   "ok": false,
+   "reason": "URLError",
+   "name": "Natural TV (720p) [Not 24/7]",
+   "group": "French Language"
+  }
+ }
+}

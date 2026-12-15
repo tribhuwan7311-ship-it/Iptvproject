@@ -1,0 +1,379 @@
+CHEF — REMOVED (NOT WORKING): 376 of 1020
+Tested 2026-12-15 from Muse's server.
+
+1. [Sports & Football] ADO TV (720p) — HTTP 403
+2. [Sports & Football] Al Iraqia Sport (720p) — segment HTTP 404
+3. [Sports & Football] Alfa Sport (1080p) [Not 24/7] — HTTP 403
+4. [Sports & Football] Arena Sport 1 — HTTP 503
+5. [Sports & Football] Arena Sport 1 Premium — HTTP 403
+6. [Sports & Football] Arena Sport 2 — HTTP 503
+7. [Sports & Football] Arena Sport Premium M1 — HTTP 403
+8. [Sports & Football] Arena Sport Premium M2 — HTTP 403
+9. [Sports & Football] Arena Sport Premium M3 — HTTP 403
+10. [Sports & Football] Awapa Sports TV (1080p) [Not 24/7] — HTTP 400
+11. [Sports & Football] AyM Sports (1080p) — HTTP 404
+12. [Sports & Football] Azteca Deportes Network (720p) — URLError
+13. [Sports & Football] Band Sports (1080p) — HTTP 403
+14. [Sports & Football] Belarus-5 HD (1080p) — HTTP 400
+15. [Sports & Football] Belarus-5 Internet (1080p) [Not 24/7] — variant HTTP 504
+16. [Sports & Football] Boks TV (720p) — URLError
+17. [Sports & Football] Canal do Inter (720p) [Not 24/7] — URLError
+18. [Sports & Football] Canal+ Golf — URLError
+19. [Sports & Football] Canal+ Sport 2 SK — HTTP 400
+20. [Sports & Football] Canal+ Sport 3 SK — HTTP 400
+21. [Sports & Football] Canal+ Sport 4 SK — HTTP 400
+22. [Sports & Football] Canal+ Sport 5 SK — HTTP 400
+23. [Sports & Football] Canal+ Sport 6 SK — HTTP 400
+24. [Sports & Football] Canal+ Sport 7 SK — HTTP 400
+25. [Sports & Football] Canal+ Sport 8 SK — HTTP 400
+26. [Sports & Football] Canal+ Sport SK — HTTP 400
+27. [Sports & Football] CBC Sport [Geo-blocked] — HTTP 403
+28. [Sports & Football] CCTV-5+ (1080p) — variant HTTP 404
+29. [Sports & Football] CCTV-16 HD (1080p) — invalid playlist
+30. [Sports & Football] CDN Deportes (720p) [Not 24/7] — HTTP 401
+31. [Sports & Football] Combate (720p) — URLError
+32. [Sports & Football] DAZN 1 Germany — URLError
+33. [Sports & Football] DAZN 1 Portugal — HTTP 404
+34. [Sports & Football] DAZN 2 Germany — URLError
+35. [Sports & Football] DAZN F1 (1080p) — HTTP 403
+36. [Sports & Football] DeporTV (1080p) — HTTP 403
+37. [Sports & Football] Diema Sport (1080p) — HTTP 429
+38. [Sports & Football] DSports 2 — HTTP 403
+39. [Sports & Football] DSports (1080p) — URLError
+40. [Sports & Football] El-Heddaf TV (1080p) — HTTP 404
+41. [Sports & Football] Eleven Sports 1 — URLError
+42. [Sports & Football] Eleven Sports 2 (1080p) — URLError
+43. [Sports & Football] Eleven Sports 3 (1080p) — URLError
+44. [Sports & Football] Eleven Sports 4 (1080p) — URLError
+45. [Sports & Football] ESPN 2 Latin America Argentina — HTTP 403
+46. [Sports & Football] ESPN 3 (1080p) — URLError
+47. [Sports & Football] ESPN 3 Latin America (1080p) — HTTP 403
+48. [Sports & Football] ESPN 3 Latin America Argentina — HTTP 403
+49. [Sports & Football] ESPN 4 Latin America (1080p) — HTTP 403
+50. [Sports & Football] ESPN 6 Latin America (1080p) — HTTP 403
+51. [Sports & Football] ESPN 7 Latin America (1080p) — HTTP 403
+52. [Sports & Football] ESPN (United States) (432p) — URLError
+53. [Sports & Football] ESPN Deportes HD (720p) — URLError
+54. [Sports & Football] ESPN Latin America (1080p) — HTTP 403
+55. [Sports & Football] ESPN Latin America Argentina — HTTP 403
+56. [Sports & Football] ESPN Latin America Mexico — HTTP 403
+57. [Sports & Football] ESPN Premium — HTTP 403
+58. [Sports & Football] ESPN Premium HD (1080p) — HTTP 403
+59. [Sports & Football] Esport3 (1080p) [Geo-blocked] — HTTP 403
+60. [Sports & Football] Esport3 Originals (1080p) [Not 24/7] — segment HTTP 403
+61. [Sports & Football] European Racing Channel — URLError
+62. [Sports & Football] Eurosport 1 Portugal — URLError
+63. [Sports & Football] Eurosport 1 Romania — URLError
+64. [Sports & Football] Eurosport 1 Serbia — URLError
+65. [Sports & Football] Eurosport 1 Spain (576p) — HTTP 403
+66. [Sports & Football] Eurosport 1 Polska (1080p) — URLError
+67. [Sports & Football] Eurosport 2 Germany — HTTP 404
+68. [Sports & Football] Eurosport 2 Portugal — URLError
+69. [Sports & Football] Eurosport 2 Romania — URLError
+70. [Sports & Football] Eurosport 2 Spain (1080p) — HTTP 403
+71. [Sports & Football] Eurosport 2 Turkiye — URLError
+72. [Sports & Football] Eurosport 2 Polska (1080p) — URLError
+73. [Sports & Football] Eurosport 3 Polska (1080p) — HTTP 429
+74. [Sports & Football] Eurosport 4 Polska (1080p) — HTTP 429
+75. [Sports & Football] Eurosport (France) — HTTP 403
+76. [Sports & Football] Eurosport (Norway) — URLError
+77. [Sports & Football] Extreme Sports Channel (576p) — URLError
+78. [Sports & Football] F1 Channel — RemoteDisconnected
+79. [Sports & Football] FB TV (720p) — invalid playlist
+80. [Sports & Football] Fight Network (1080p) — HTTP 403
+81. [Sports & Football] FightBox Poland (576i) — URLError
+82. [Sports & Football] FON TV (1080p) — invalid playlist
+83. [Sports & Football] Fox Sports 2 (720p) — URLError
+84. [Sports & Football] Fox Sports (1080p) — URLError
+85. [Sports & Football] Fox Sports HD — HTTP 404
+86. [Sports & Football] FUTV (1080p) — HTTP 403
+87. [Sports & Football] GEM Fit — HTTP 403
+88. [Sports & Football] Golf Channel (United States) (576p) — HTTP 404
+89. [Sports & Football] Hard Knocks (1080p) [Not 24/7] — HTTP 403
+90. [Sports & Football] IRIB 3 (1082p) — variant URLError
+91. [Sports & Football] Jiangsu Sports & Leisure Channel (576p) — URLError
+92. [Sports & Football] K19 — HTTP 403
+93. [Sports & Football] KHL (720p) — URLError
+94. [Sports & Football] Kozoom TV (1080p) — variant HTTP 404
+95. [Sports & Football] L1 (1080p) — URLError
+96. [Sports & Football] Lazio Style Channel HD (720p) — HTTP 403
+97. [Sports & Football] Loverseny kozvetites (420p) — URLError
+98. [Sports & Football] LRT Plius (1080p) [Geo-blocked] — HTTP 403
+99. [Sports & Football] M-Net Sport (720p) — invalid playlist
+100. [Sports & Football] Maincast Sport — URLError
+101. [Sports & Football] Marquee Sports Network (576p) — HTTP 404
+102. [Sports & Football] Match4 (1080p) — URLError
+103. [Sports & Football] Match! Arena (720p) — URLError
+104. [Sports & Football] Match! Boets (576p) — URLError
+105. [Sports & Football] Match! Igra (720p) — URLError
+106. [Sports & Football] Match! Planeta (576p) — HTTP 403
+107. [Sports & Football] Match! Strana (720p) — URLError
+108. [Sports & Football] Match! Ultra (1080p) — URLError
+109. [Sports & Football] Meridiano TV (576p) — HTTP 404
+110. [Sports & Football] MMA TV (576p) — URLError
+111. [Sports & Football] Movistar Deportes (1080p) — HTTP 403
+112. [Sports & Football] MRTV Sports [Not 24/7] — URLError
+113. [Sports & Football] Multivision Sports (720p) [Not 24/7] — HTTP 500
+114. [Sports & Football] N Sports (1080p) — URLError
+115. [Sports & Football] NHL AntenaPlay (576i) [Not 24/7] — HTTP 404
+116. [Sports & Football] Okko Futbol (576p) — HTTP 400
+117. [Sports & Football] Olympic Channel (1080p) [Geo-blocked] — HTTP 403
+118. [Sports & Football] ON Golf (1080p) — HTTP 404
+119. [Sports & Football] One Golf (720p) — URLError
+120. [Sports & Football] Overtime (1080p) — HTTP 502
+121. [Sports & Football] PK Sports (720p) — URLError
+122. [Sports & Football] Polsat Sport Fight — URLError
+123. [Sports & Football] Polsat Sport Premium 1 — URLError
+124. [Sports & Football] Polsat Sport Premium 2 — URLError
+125. [Sports & Football] Prima PPV 3 (576p) — HTTP 403
+126. [Sports & Football] Prima Sport 4 HD — HTTP 403
+127. [Sports & Football] PTV Sports (1080p) — URLError
+128. [Sports & Football] Radio Turrialba TV Sports (720p) [Not 24/7] — URLError
+129. [Sports & Football] Red Bull TV SD (1080p) — variant HTTP 404
+130. [Sports & Football] RTSH Sport (1080p) — URLError
+131. [Sports & Football] Russian Extreme (576p) — URLError
+132. [Sports & Football] San Marino RTV Sport (720p) — variant HTTP 404
+133. [Sports & Football] Shandong TV Sports Channel (1080p) [Geo-blocked] — HTTP 403
+134. [Sports & Football] Sharjah Sports (1080p) [Geo-blocked] — HTTP 403
+135. [Sports & Football] SKI TV (1080p) [Not 24/7] — URLError
+136. [Sports & Football] Sky Racing 2 (720p) [Geo-blocked] — HTTP 403
+137. [Sports & Football] Sky Sport F1 (Germany) — HTTP 403
+138. [Sports & Football] Sky Sport F1 (Italy) — HTTP 429
+139. [Sports & Football] Sky Sport Golf — HTTP 403
+140. [Sports & Football] Sky Sport Mix — HTTP 403
+141. [Sports & Football] Sky Sport News — HTTP 403
+142. [Sports & Football] Sky Sport Tennis — HTTP 403
+143. [Sports & Football] Sky Sport Top Event — HTTP 403
+144. [Sports & Football] Sky Sports 1 (1080p) — HTTP 403
+145. [Sports & Football] Sky Sports 2 (1080p) — HTTP 404
+146. [Sports & Football] Sky Sports F1 (720p) — HTTP 404
+147. [Sports & Football] Sky Sports Football — URLError
+148. [Sports & Football] Sky Sports News (Ireland) (720p) — URLError
+149. [Sports & Football] Sky Sports News (United Kingdom) (576p) — HTTP 404
+150. [Sports & Football] Sky Sports NFL (720p) — HTTP 404
+151. [Sports & Football] Sport 1 (Slovakia) — HTTP 400
+152. [Sports & Football] Sport 2 (Slovakia) — HTTP 400
+153. [Sports & Football] Sport (Kyrgyzstan) (480p) [Not 24/7] — HTTP 403
+154. [Sports & Football] Sport TV1 — URLError
+155. [Sports & Football] Sport TV2 — URLError
+156. [Sports & Football] Sport TV5 — URLError
+157. [Sports & Football] Sport TV6 — URLError
+158. [Sports & Football] Sport TV7 — URLError
+159. [Sports & Football] Sport TV (1080p) — HTTP 400
+160. [Sports & Football] Sport TV+ — URLError
+161. [Sports & Football] Sport+ Qazaqstan (1080p) — HTTP 403
+162. [Sports & Football] Sportitalia 24 (720p) [Geo-blocked] — HTTP 403
+163. [Sports & Football] Sportitalia (1080p) — URLError
+164. [Sports & Football] Sportitalia Motori (720p) [Geo-blocked] — HTTP 403
+165. [Sports & Football] Sportitalia Solocalcio (1080p) — HTTP 403
+166. [Sports & Football] SportsMax News (1080p) — URLError
+167. [Sports & Football] SporTV 2 (1080p) — HTTP 403
+168. [Sports & Football] SporTV 3 (1080p) — HTTP 403
+169. [Sports & Football] Sporty TV — HTTP 404
+170. [Sports & Football] Sqala TV (720p) — HTTP 404
+171. [Sports & Football] Star Sports Khel (1080p) — HTTP 403
+172. [Sports & Football] Start Triumf (1080p) — HTTP 403
+173. [Sports & Football] SuperTennis — HTTP 404
+174. [Sports & Football] Suspilne. Sport [Geo-blocked] — HTTP 403
+175. [Sports & Football] T Sports (1080p) — HTTP 404
+176. [Sports & Football] Talent TV (720p) — empty playlist
+177. [Sports & Football] TDM Sports (720p) — URLError
+178. [Sports & Football] Teledeporte (720p) [Geo-blocked] — segment HTTP 403
+179. [Sports & Football] Ten Sports Pakistan — URLError
+180. [Sports & Football] The Cycling Channel — URLError
+181. [Sports & Football] Tigo Sports+ (1280p) — HTTP 403
+182. [Sports & Football] TJK TV 2 (1080p) [Not 24/7] — HTTP 401
+183. [Sports & Football] TNT Sports (Argentina) — HTTP 404
+184. [Sports & Football] TNT Sports (Chile) (480p) — HTTP 404
+185. [Sports & Football] TNT Sports Premium HD — HTTP 404
+186. [Sports & Football] TRT Spor (720p) — URLError
+187. [Sports & Football] TRT Spor Yildiz (1440p) [Geo-blocked] — segment HTTP 403
+188. [Sports & Football] TV 2 Sport — URLError
+189. [Sports & Football] TV Cuatro 4.3 (1080p) — HTTP 403
+190. [Sports & Football] TVMatic Fight (720p) — URLError
+191. [Sports & Football] TVRI Sport (1080p) — URLError
+192. [Sports & Football] UPL.TV — URLError
+193. [Sports & Football] USA Network (720p) — URLError
+194. [Sports & Football] V Sport Golf — URLError
+195. [Sports & Football] Varzesh TV (1082p) — variant URLError
+196. [Sports & Football] viju+ Sport (576p) — URLError
+197. [Sports & Football] Vital Drive — URLError
+198. [Sports & Football] Volleyball (1080p) — invalid variant playlist
+199. [Sports & Football] WAPA-TV 4.2 (720p) [Not 24/7] — HTTP 503
+200. [Sports & Football] Willow (720p) — URLError
+201. [Sports & Football] YES — HTTP 204
+202. [France] arte (France) (1080p) — URLError
+203. [France] BFM Alsace (1080p) — HTTP 403
+204. [France] BFM Business (1080p) — HTTP 403
+205. [France] BFM Cote d'Azur (1080p) — HTTP 403
+206. [France] BFM DICI Alpes du Sud (1080p) — HTTP 403
+207. [France] BFM DICI Haute-Provence (1080p) — HTTP 403
+208. [France] BFM Grand Lille (1080p) — HTTP 403
+209. [France] BFM Grand Littoral (1080p) — HTTP 403
+210. [France] BFM Lyon (1080p) — HTTP 403
+211. [France] BFM Marseille (1080p) — HTTP 403
+212. [France] BFM Normandie (1080p) — HTTP 403
+213. [France] BFM Tech & Co (1080p) — HTTP 403
+214. [France] BFM Var (1080p) — HTTP 403
+215. [France] BTL TV (Netherlands) (1080p) — HTTP 403
+216. [France] Canal J (1080p) — HTTP 429
+217. [France] Cine+ Classic (1080p) — HTTP 429
+218. [France] Clubbing TV France — HTTP 504
+219. [France] Comedie+ (1080p) — HTTP 429
+220. [France] Disney Channel (France) — HTTP 429
+221. [France] Disney Jr. (France) (1080p) — URLError
+222. [France] France 3 Lorraine (1080p) — URLError
+223. [France] France 24 (1080p) — URLError
+224. [France] Francophonie24 (1080p) — URLError
+225. [France] ILTV (720p) — HTTP 403
+226. [France] Investigation Discovery (France) — HTTP 404
+227. [France] KTO (404p) [Not 24/7] — HTTP 400
+228. [France] LCI HD (1080p) — URLError
+229. [France] Littoral FM TV (720p) — HTTP 404
+230. [France] M6 HD (1080p) — HTTP 403
+231. [France] MCM Pop — HTTP 403
+232. [France] Mezzo — HTTP 403
+233. [France] Mezzo Live — URLError
+234. [France] Monte Carlo Digital Television (1080p) — invalid playlist
+235. [France] Moselle TV (720p) [Not 24/7] — HTTP 403
+236. [France] Museum TV French [Geo-blocked] — URLError
+237. [France] NRJ Hits — URLError
+238. [France] Syfy — HTTP 403
+239. [France] TeleGohelle — HTTP 404
+240. [France] TiVi5 Monde [Geo-blocked] — HTTP 403
+241. [France] Turbo (720p) — HTTP 404
+242. [France] TV5Monde Info (1080p) — HTTP 401
+243. [France] TV5Monde Style — URLError
+244. [France] TV78 (720p) — HTTP 404
+245. [France] TVR (France) (720p) — HTTP 404
+246. [France] TZiK [Not 24/7] — URLError
+247. [France] ViaOccitanie (540p) [Not 24/7] — HTTP 502
+248. [France] viaTelePaese (720p) — HTTP 404
+249. [Morocco] Al Maghribia (1080p) — HTTP 404
+250. [Morocco] CNA (Algeria) (360p) [Not 24/7] — HTTP 403
+251. [Algeria] Elwatania TV (1080i) — URLError
+252. [French Language] 7 Info (1080p) — segment HTTP 401
+253. [French Language] A2i Naija (720p) [Not 24/7] — HTTP 404
+254. [French Language] A12 TV — HTTP 404
+255. [French Language] AC TV (480p) [Not 24/7] — URLError
+256. [French Language] Afrique54 TV (720p) — HTTP 404
+257. [French Language] Afrique Media (720p) — variant HTTP 403
+258. [French Language] Afro Magic Channel — HTTP 404
+259. [French Language] Amani TV (1080p) [Not 24/7] — URLError
+260. [French Language] Antenne A — URLError
+261. [French Language] ATV (Guinea) (400p) [Not 24/7] — URLError
+262. [French Language] Balafon TV [Geo-blocked] — HTTP 404
+263. [French Language] Beb TV (720p) — HTTP 403
+264. [French Language] Bel RTL (1080p) — HTTP 400
+265. [French Language] Benin TV Junior (720p) — HTTP 403
+266. [French Language] Boss Brothers TV (1080p) — URLError
+267. [French Language] Bruzz (720p) — HTTP 403
+268. [French Language] Canal 3 (Burkina Faso) — HTTP 403
+269. [French Language] Canal Z (1080p) — HTTP 403
+270. [French Language] Canal Zoom [Geo-blocked] — HTTP 403
+271. [French Language] Chabiba TV (360p) [Not 24/7] — HTTP 404
+272. [French Language] Champion TV — invalid playlist
+273. [French Language] CNM TV (720p) [Not 24/7] — HTTP 404
+274. [French Language] Congo Planet Television (1080p) [Not 24/7] — TimeoutError
+275. [French Language] Couleur 3 (720p) — HTTP 403
+276. [French Language] CRTV (Cameroon) (1080p) — empty playlist
+277. [French Language] D3 TV (720p) — URLError
+278. [French Language] Dega TV (720p) [Not 24/7] — HTTP 404
+279. [French Language] Digital Congo TV — URLError
+280. [French Language] Dounia TV — URLError
+281. [French Language] Dynamic Gospel TV (480p) [Not 24/7] — URLError
+282. [French Language] Ecclesia TV (Ivory Coast) — HTTP 404
+283. [French Language] Ev-tele (720p) — HTTP 404
+284. [French Language] Evasion TV — URLError
+285. [French Language] Exploits TV — HTTP 404
+286. [French Language] FashionTV (India) (576p) — HTTP 404
+287. [French Language] For You TV — HTTP 404
+288. [French Language] Fun Vision (1080p) — variant HTTP 404
+289. [French Language] Guide Love TV (720p) — HTTP 404
+290. [French Language] Guinee TV1 (1080p) — HTTP 404
+291. [French Language] HC2 TV — URLError
+292. [French Language] Ici Radio-Canada Tele CBAFT-DT [Geo-blocked] — HTTP 403
+293. [French Language] Ici Radio-Canada Tele CBKFT-DT [Geo-blocked] — HTTP 403
+294. [French Language] Ici Radio-Canada Tele CBLFT-DT [Geo-blocked] — HTTP 403
+295. [French Language] Ici Radio-Canada Tele CBOFT-DT [Geo-blocked] — HTTP 403
+296. [French Language] Ici Radio-Canada Tele CBUFT-DT [Geo-blocked] — HTTP 403
+297. [French Language] Ici Radio-Canada Tele CBVT-DT [Geo-blocked] — HTTP 403
+298. [French Language] Ici Radio-Canada Tele CBWFT-DT [Geo-blocked] — HTTP 403
+299. [French Language] Ici Radio-Canada Tele CBXFT-DT [Geo-blocked] — HTTP 403
+300. [French Language] Ici Radio-Canada Tele CJBR-DT [Geo-blocked] — HTTP 403
+301. [French Language] Ici Radio-Canada Tele CKSH-DT [Geo-blocked] — HTTP 403
+302. [French Language] Ici Radio-Canada Tele CKTM-DT [Geo-blocked] — HTTP 403
+303. [French Language] Ici Radio-Canada Tele CKTV-DT [Geo-blocked] — HTTP 403
+304. [French Language] Ici RDI (720p) — HTTP 403
+305. [French Language] Impact TV (Burkina Faso) — HTTP 404
+306. [French Language] JapanimTV (1080p) — segment HTTP 404
+307. [French Language] KassouaTV (720p) — HTTP 404
+308. [French Language] Kemet TV — URLError
+309. [French Language] Kin24 — URLError
+310. [French Language] LBFD RTV (1080p) — HTTP 404
+311. [French Language] LCN [Geo-blocked] — HTTP 403
+312. [French Language] Le Monde en 24h — HTTP 404
+313. [French Language] Legislative Assembly of Ontario — URLError
+314. [French Language] LM TV French (720p) [Not 24/7] — HTTP 404
+315. [French Language] Luxe TV (1080p) — URLError
+316. [French Language] MCM Top (Russia) (576p) — URLError
+317. [French Language] Mikuba TV (480p) [Not 24/7] — URLError
+318. [French Language] Miracle TV+ (720p) — HTTP 403
+319. [French Language] Montreal Greek TV (480p) — segment HTTP 404
+320. [French Language] MTA1 World (720p) — segment HTTP 404
+321. [French Language] MTA2 Europe (720p) — segment HTTP 404
+322. [French Language] Natural TV (720p) [Not 24/7] — URLError
+323. [French Language] Netalkole TV (720p) [Not 24/7] — URLError
+324. [French Language] Novela Channel (720p) [Not 24/7] — HTTP 404
+325. [French Language] NTV (Ivory Coast) (1080p) [Not 24/7] — HTTP 403
+326. [French Language] NW Economie (576p) — HTTP 403
+327. [French Language] NW Info (576p) — HTTP 403
+328. [French Language] NW Magazine (576p) — HTTP 403
+329. [French Language] One Nation TV (720p) [Not 24/7] — HTTP 404
+330. [French Language] ONE-TV (720p) [Not 24/7] — URLError
+331. [French Language] ORTM 1 — HTTP 403
+332. [French Language] Panafrican Media TV (480p) — URLError
+333. [French Language] Press TV French (1080p) — variant HTTP 404
+334. [French Language] PSTV HD (480p) [Not 24/7] — URLError
+335. [French Language] QU4TRE Liege Media (1080p) — HTTP 403
+336. [French Language] Radio Contact (1080p) — HTTP 400
+337. [French Language] Radio Tele Amen FM (360p) [Not 24/7] — URLError
+338. [French Language] Radio Tele Ginen (1080p) — HTTP 404
+339. [French Language] Radio Tele Kajou (480p) [Not 24/7] — HTTP 404
+340. [French Language] Radio Tele Puissance — HTTP 403
+341. [French Language] Radio Tele Wisdom (360p) [Not 24/7] — HTTP 404
+342. [French Language] Radio Television Shilo (720p) [Not 24/7] — URLError
+343. [French Language] Reflet TV (1080p) — TimeoutError
+344. [French Language] RTB (360p) [Not 24/7] — HTTP 403
+345. [French Language] RTI 1 (1080p) — HTTP 404
+346. [French Language] RTNC 3 — URLError
+347. [French Language] RTNC (1080p) — URLError
+348. [French Language] RTS Info (1080p) — HTTP 403
+349. [French Language] RTVS1 — URLError
+350. [French Language] Saraounia TV — URLError
+351. [French Language] Serie Max (720p) — HTTP 404
+352. [French Language] SOS Docteur TV (480p) [Not 24/7] — HTTP 404
+353. [French Language] SunuLabel TV (480p) [Not 24/7] — URLError
+354. [French Language] Tele Congo (720p) — URLError
+355. [French Language] Tele Haiti (1088p) [Not 24/7] — URLError
+356. [French Language] Tele MB (1080p) — HTTP 403
+357. [French Language] Tele Pam (1080p) — URLError
+358. [French Language] Tele Tchad (1080p) — HTTP 403
+359. [French Language] TeleMusik Senegal (720p) — HTTP 404
+360. [French Language] TM1 TV (360p) [Not 24/7] — URLError
+361. [French Language] TNH (720p) — HTTP 403
+362. [French Language] TR24 Television (720p) — HTTP 404
+363. [French Language] TV5Monde Asia (1080p) — URLError
+364. [French Language] TV5Monde Europe (1080p) — URLError
+365. [French Language] TV5Monde Latin America (720p) — URLError
+366. [French Language] TV5Monde Pacific — URLError
+367. [French Language] TV5 Quebec Canada (1080p) — URLError
+368. [French Language] TV5 Unis — URLError
+369. [French Language] TV Lux (Belgium) (1080p) — HTTP 403
+370. [French Language] TVA (Canada) CFTM-DT [Geo-blocked] — HTTP 403
+371. [French Language] TVCARiB (720p) [Not 24/7] — HTTP 404
+372. [French Language] TVcom (1080p) — HTTP 403
+373. [French Language] TVM 3 (1080p) — HTTP 403
+374. [French Language] TVT (Togo) (720p) [Not 24/7] — URLError
+375. [French Language] Vedia (1080p) — HTTP 403
+376. [French Language] ViaATV (1080p) [Geo-blocked] — HTTP 502
