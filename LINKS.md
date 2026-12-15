@@ -4,11 +4,12 @@ Expiry: none. These links do not expire.
 
 ## Short links — direct channels (use these in your player)
 
-### Hindi + Nepali + English Sports + Bhojpuri — 436 working channels
+### Hindi + Nepali + English + Bhojpuri — 384 channels by category
 https://raw.githubusercontent.com/tribhuwan7311-ship-it/Iptvproject/main/cricket.m3u
 
-Only Hindi, Nepali and English-language sports channels — no other
-languages. Groups: English Sports 162, Hindi 334, Nepali 15.
+Categories per language: Entertainment, Sports, Music, Others
+(e.g. Hindi Entertainment, English Sports, Nepali Music).
+Religious channels removed.
 
 ### English + French language — 3,375 channels
 https://raw.githubusercontent.com/tribhuwan7311-ship-it/Iptvproject/main/en-fr.m3u
