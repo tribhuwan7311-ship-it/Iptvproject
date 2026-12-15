@@ -1,0 +1,33 @@
+name: cricket-test
+on:
+  push:
+    paths:
+      - ".github/workflows/cricket-test.yml"
+      - "tools/test_playlist.py"
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test cricket channels
+        run: |
+          python3 tools/test_playlist.py cricket.m3u cricket
+          cp cricket-working.m3u cricket.m3u
+          {
+            echo "## Cricket test summary"
+            head -2 cricket-working-list.txt
+            head -2 cricket-removed-list.txt
+            echo "### Removed channels"
+            cat cricket-removed-list.txt
+          } >> "$GITHUB_STEP_SUMMARY"
+          rm -f cricket-working.m3u cricket-working-list.txt cricket-removed-list.txt cricket-test-results.json
+      - name: Commit cleaned playlist
+        run: |
+          git config user.name "playlist-test-bot"
+          git config user.email "playlist-test-bot@users.noreply.github.com"
+          git add cricket.m3u
+          git commit -m "Clean cricket.m3u: remove non-working channels [skip ci]" || echo "nothing to commit"
+          git push
