@@ -22,6 +22,11 @@ https://raw.githubusercontent.com/tribhuwan7311-ship-it/Iptvproject/main/2ndcode
 Second short link for the French playlist above (same channels,
 direct version so players load the channels).
 
+### chef — French, France, Morocco, Algeria — 1,020 channels
+https://raw.githubusercontent.com/tribhuwan7311-ship-it/Iptvproject/main/chef.m3u
+
+Copy of 2ndcode.m3u (same channels).
+
 These short playlists contain the real channels directly.
 
 ## Original source-list links (links to other lists; many players won't expand these)
