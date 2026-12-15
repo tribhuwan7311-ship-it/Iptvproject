@@ -1,0 +1,33 @@
+name: fr-test
+on:
+  push:
+    paths:
+      - ".github/workflows/fr-test.yml"
+      - "tools/test_playlist.py"
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test fr-ma-dz channels
+        run: |
+          python3 tools/test_playlist.py fr-ma-dz.m3u fr
+          cp fr-working.m3u fr-ma-dz.m3u
+          {
+            echo "## fr-ma-dz test summary"
+            head -2 fr-working-list.txt
+            head -2 fr-removed-list.txt
+            echo "### Removed channels"
+            cat fr-removed-list.txt
+          } >> "$GITHUB_STEP_SUMMARY"
+          rm -f fr-working.m3u fr-working-list.txt fr-removed-list.txt fr-test-results.json
+      - name: Commit cleaned playlist
+        run: |
+          git config user.name "playlist-test-bot"
+          git config user.email "playlist-test-bot@users.noreply.github.com"
+          git add fr-ma-dz.m3u
+          git commit -m "Clean fr-ma-dz.m3u: remove non-working channels [skip ci]" || echo "nothing to commit"
+          git push
