@@ -1,0 +1,27 @@
+name: fr-streamvision
+on:
+  push:
+    paths:
+      - ".github/workflows/fr-streamvision.yml"
+      - "tools/streamvision_compat.py"
+permissions:
+  contents: write
+jobs:
+  compat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Make playlist StreamVision compatible
+        run: |
+          python3 tools/streamvision_compat.py fr-ma-dz.m3u | tee /tmp/summary.txt
+          cat /tmp/summary.txt >> "$GITHUB_STEP_SUMMARY"
+      - name: Commit playlist
+        run: |
+          git config user.name "playlist-test-bot"
+          git config user.email "playlist-test-bot@users.noreply.github.com"
+          git add fr-ma-dz.m3u
+          git commit -m "Make fr-ma-dz StreamVision compatible [skip ci]" || echo "nothing to commit"
+          git push
