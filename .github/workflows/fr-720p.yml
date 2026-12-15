@@ -1,0 +1,25 @@
+name: fr-720p
+on:
+  push:
+    paths:
+      - ".github/workflows/fr-720p.yml"
+      - "tools/pick_720p.py"
+permissions:
+  contents: write
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Switch channels to 720p
+        run: |
+          python3 tools/pick_720p.py fr-ma-dz.m3u | tee /tmp/summary.txt
+          cat /tmp/summary.txt >> "$GITHUB_STEP_SUMMARY"
+      - name: Commit playlist
+        run: |
+          git config user.name "playlist-test-bot"
+          git config user.email "playlist-test-bot@users.noreply.github.com"
+          git add fr-ma-dz.m3u
+          git commit -m "Switch fr-ma-dz channels to 720p where available [skip ci]" || echo "nothing to commit"
+          git push
