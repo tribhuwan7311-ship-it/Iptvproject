@@ -1,0 +1,29 @@
+name: en-test
+on:
+  push:
+    paths:
+      - ".github/workflows/en-test.yml"
+      - "tools/test_playlist.py"
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test en-fr channels
+        run: |
+          python3 tools/test_playlist.py en-fr.m3u en
+          cp en-working.m3u en-fr.m3u
+          echo "## en-fr test" >> "$GITHUB_STEP_SUMMARY"
+          cat en-summary.txt >> "$GITHUB_STEP_SUMMARY" || true
+          cat en-removed-list.txt >> "$GITHUB_STEP_SUMMARY" || true
+          rm -f en-working.m3u en-removed-list.txt en-summary.txt en-test-results.json
+      - name: Commit playlist
+        run: |
+          git config user.name "playlist-test-bot"
+          git config user.email "playlist-test-bot@users.noreply.github.com"
+          git add en-fr.m3u
+          git commit -m "Clean en-fr.m3u: remove non-working channels [skip ci]" || echo "nothing to commit"
+          git push
