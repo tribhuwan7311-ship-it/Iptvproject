@@ -11,7 +11,7 @@ Categories per language: Entertainment, Sports, Music, Others
 (e.g. Hindi Entertainment, English Sports, Nepali Music).
 Religious channels removed.
 
-### English + French language — 3,375 channels
+### English + French language — 2,553 working channels (automatic quality)
 https://raw.githubusercontent.com/tribhuwan7311-ship-it/Iptvproject/main/en-fr.m3u
 
 ### French — France, Morocco, Algeria — 518 StreamVision-ready channels
