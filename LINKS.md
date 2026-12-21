@@ -11,6 +11,11 @@ Categories per language: Entertainment, Sports, Music, Others
 (e.g. Hindi Entertainment, English Sports, Nepali Music).
 Religious channels removed.
 
+### rabin — Hindi + Nepali + English + Bhojpuri — 384 channels by category
+https://raw.githubusercontent.com/tribhuwan7311-ship-it/Iptvproject/main/rabin.m3u
+
+Exact copy of cricket.m3u (same channels and categories).
+
 ### English + French language — 2,553 working channels (automatic quality)
 https://raw.githubusercontent.com/tribhuwan7311-ship-it/Iptvproject/main/en-fr.m3u
 
