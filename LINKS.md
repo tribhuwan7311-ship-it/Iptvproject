@@ -4,7 +4,7 @@ Expiry: none. These links do not expire.
 
 ## Short links — direct channels (use these in your player)
 
-### Hindi + Nepali + English + Bhojpuri — 384 channels by category
+### Hindi + Nepali + English + Bhojpuri — 124 selected channels by category
 https://raw.githubusercontent.com/tribhuwan7311-ship-it/Iptvproject/main/cricket.m3u
 
 Categories per language: Entertainment, Sports, Music, Others
