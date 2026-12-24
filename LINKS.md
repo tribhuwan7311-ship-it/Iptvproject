@@ -21,7 +21,7 @@ https://raw.githubusercontent.com/tribhuwan7311-ship-it/Iptvproject/main/rabingf
 
 Exact copy of cricket.m3u (same channels and categories).
 
-### binesh — Hindi + Nepali + English + Bhojpuri — 124 selected channels
+### binesh — Hindi + Nepali + English + Bhojpuri — 106 channels
 https://raw.githubusercontent.com/tribhuwan7311-ship-it/Iptvproject/main/binesh.m3u
 
 Exact copy of cricket.m3u (same selected channels and categories).
