@@ -21,6 +21,11 @@ https://raw.githubusercontent.com/tribhuwan7311-ship-it/Iptvproject/main/rabingf
 
 Exact copy of cricket.m3u (same channels and categories).
 
+### binesh — Hindi + Nepali + English + Bhojpuri — 124 selected channels
+https://raw.githubusercontent.com/tribhuwan7311-ship-it/Iptvproject/main/binesh.m3u
+
+Exact copy of cricket.m3u (same selected channels and categories).
+
 ### English + French language — 2,553 working channels (automatic quality)
 https://raw.githubusercontent.com/tribhuwan7311-ship-it/Iptvproject/main/en-fr.m3u
 
