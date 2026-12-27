@@ -344,6 +344,9 @@ http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212610
 #EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[IN*] Cricbuzz 1 Cricket" tvg-logo="" group-title="Sports",[IN*] Cricbuzz 1
 https://003.cdnplayer.eu/live/csstream1/playlist.m3u8?id=1001&pk=1a935ac0aeef5983a57d3120e7d05004286ffc8bde48574cf8697a8fa761fd1ce569616141f4c4a49daaf91230cbbec61fceb0619fe88f77bfa0ba842b816b5a
 
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[IN*] Cricbuzz 2 Cricket" tvg-logo="" group-title="Sports",[IN*] Cricbuzz 2
+ Cricket https://005.cdnplayer.eu/live/csstream6/playlist.m3u8?id=1006&pk=1a935ac0aeef5983a57d3120e7d05004286ffc8bde48574cf8697a8fa761fd1ce569616141f4c4a49daaf91230cbbec61fceb0619fe88f77bfa0ba842b816b5a
+
 
 #EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[IN*] Star Sports 2" tvg-logo="" group-title="Sports",[IN*] Star Sports 2
 http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212611
