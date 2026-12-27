@@ -71,10 +71,6 @@ https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/in
 https://samitaorigin.tangotv.in/KABADDI24X7/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="7XMusic.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/7X_Music.png" group-title="Hindi Music",7X Music (1080p)
 https://7xshreeshyam.akamaized.net/7XPunjabi/index.m3u8
-#EXTINF:-1 tvg-id="9XJalwa.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_9X_JALWA/images/LOGO_HD/image.png" group-title="Hindi Music",9X Jalwa (1080p)
-https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8
-#EXTINF:-1 tvg-id="9XM.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_9XM/images/LOGO_HD/image.png" group-title="Hindi Music",9XM (1080p)
-https://wiselp.wiseplayout.com/9XM/master.m3u8
 #EXTINF:-1 tvg-id="BalleBalle.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Balle_Balle_TV.png" group-title="Hindi Music",Balle Balle (1080p)
 https://mcncdndigital.com/worldpunjabitv/index.m3u8
 #EXTINF:-1 tvg-id="BalleBalle.in@HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Balle_Balle_TV.png" group-title="Hindi Music",Balle Balle HD (1080p)
@@ -151,10 +147,6 @@ https://raycom-accdn-firetv.amagi.tv/playlist.m3u8
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8
 #EXTINF:-1 tvg-id="beINSPORTSXTRA.us@SD" tvg-logo="https://i.ibb.co/HT49GPmB/XTRA-2.png" group-title="English Sports",beIN SPORTS XTRA (1080p)
 https://bein-xtra-bein.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="BEKSports.us@West" tvg-logo="https://i.imgur.com/1l3t5jd.png" group-title="English Sports",BEK Sports West (720p)
-https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="CBSSportsHQ.us@SD" tvg-logo="https://i.imgur.com/q8BENJg.png" group-title="English Sports",CBS Sports HQ (720p)
-https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8
 #EXTINF:-1 tvg-id="CricketGold.au@SD" tvg-logo="https://resources.cricket-australia.pulselive.com/cricket-australia/photo/2025/07/25/836eddae-4329-4542-ad17-dcd37e9d951a/Cricket-Gold-1920x1080_noBG.png" group-title="English Sports",Cricket Gold (1080p)
 https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8
 #EXTINF:-1 tvg-id="ESPN.us@HD" tvg-logo="https://imgx.fubo.tv/station_logos/espn-hd_c.png" group-title="English Sports",ESPN (United States) HD (720p)
@@ -217,11 +209,6 @@ https://cdn.ottlive.co.in/mahuakhabar/index.m3u8
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBiharJharkhand.m3u8
 #EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[IN*] Star Sports 1" tvg-logo="" group-title="Sports",[IN*] Star Sports 1
 http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212610
-#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[IN*] Cricbuzz 1 Cricket" tvg-logo="" group-title="Sports",[IN*] Cricbuzz 1
-https://003.cdnplayer.eu/live/csstream1/playlist.m3u8?id=1001&pk=1a935ac0aeef5983a57d3120e7d05004286ffc8bde48574cf8697a8fa761fd1ce569616141f4c4a49daaf91230cbbec61fceb0619fe88f77bfa0ba842b816b5a
-#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[IN*] Cricbuzz 2 Cricket" tvg-logo="" group-title="Sports",[IN*] Cricbuzz 2
-https://005.cdnplayer.eu/live/csstream6/playlist.m3u8?id=1006&pk=1a935ac0aeef5983a57d3120e7d05004286ffc8bde48574cf8697a8fa761fd1ce569616141f4c4a49daaf91230cbbec61fceb0619fe88f77bfa0ba842b816b5a
-
 #EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[IN*] Star Sports 2" tvg-logo="" group-title="Sports",[IN*] Star Sports 2
 http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212611
 #EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[IN*] Star Sports 3" tvg-logo="" group-title="Sports",[IN*] Star Sports 3
