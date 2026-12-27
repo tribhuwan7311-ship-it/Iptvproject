@@ -2,6 +2,7 @@
 #EXTINF:-1 tvg-id="AndTV.in@International" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SYMANDTV/images/LOGO_HD/LOGO_HD_image.png" group-title="Hindi Entertainment",&TV International (1080p)
 https://3f56f997.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/playlist.m3u8
 
+
 #EXTINF:-1 tvg-id="AnmolCinema.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00260YG8.png?lock=720x540" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36" group-title="Hindi Entertainment",Anmol Cinema (576p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 http://103.175.73.12:8080/live/271/271_0.m3u8
@@ -340,6 +341,9 @@ https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main
 
 #EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[IN*] Star Sports 1" tvg-logo="" group-title="Sports",[IN*] Star Sports 1
 http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212610
+#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[IN*] Cricbuzz 1 Cricket" tvg-logo="" group-title="Sports",[IN*] Cricbuzz 1
+https://003.cdnplayer.eu/live/csstream1/playlist.m3u8?id=1001&pk=1a935ac0aeef5983a57d3120e7d05004286ffc8bde48574cf8697a8fa761fd1ce569616141f4c4a49daaf91230cbbec61fceb0619fe88f77bfa0ba842b816b5a
+
 
 #EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="[IN*] Star Sports 2" tvg-logo="" group-title="Sports",[IN*] Star Sports 2
 http://operationk.sbs:80/Ar6251hsk1212/Do7GtY02OX/212611
